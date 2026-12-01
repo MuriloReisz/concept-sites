@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kittiwake Bakehouse · Concept site</title>
+<meta name="description" content="Concept website for a made-up Cork bakehouse: sourdough, pastries and good coffee. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F1EDE3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233E4A2C'/%3E%3Cpath d='M12 36c8-10 14-12 20-4 6-8 12-6 20 4' fill='none' stroke='%23F1EDE3' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Kittiwake Bakehouse (concept)","description":"Concept site for a made-up bakery. Not a real business.","servesCuisine":"Bakery, coffee","priceRange":"€"}
+</script>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="top">
+  <a class="wordmark" href="#top" aria-label="Kittiwake Bakehouse, home">
+    <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M3 17c7-9 12-11 21-3 9-8 14-6 21 3" /></svg>
+    <span>Kittiwake</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#hours">Hours</a>
+    <a href="#find">Find us</a>
+    <a class="nav-cta" href="#hello">Order a cake</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- Hero: three planes. Arch photo (back), headline (middle), bun cut-out (front). -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">Bread that's worth getting up&nbsp;for.</h1>
+      <p class="lede">A small Cork bakehouse. Sourdough from 7, pastries all morning, and coffee made by someone who cares.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#menu">See today's menu</a>
+        <p class="oven-line" data-oven-line aria-live="polite">Checking the ovens…</p>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="arch"><img src="img/hero.webp" alt="" width="1344" height="768" fetchpriority="high" data-depth="-0.06"></div>
+      <img class="bun" src="img/bun.webp" alt="" width="640" height="540" data-depth="0.18">
+    </div>
+  </section>
+
+  <!-- Signature: the oven board, computed live from the bake schedule -->
+  <section class="oven" aria-labelledby="oven-title">
+    <div class="oven-head">
+      <h2 id="oven-title">What's in the oven</h2>
+      <p class="muted">Every batch has a time. Come for the one you like best, still warm.</p>
+    </div>
+    <ol class="bake-track" data-bake-track></ol>
+    <p class="fine">Example bake schedule for this concept site.</p>
+  </section>
+
+  <section class="menu ground-olive" id="menu" aria-labelledby="menu-title">
+    <div class="menu-intro">
+      <h2 id="menu-title">The menu</h2>
+      <p>Baked here, every morning. When it's gone, it's gone.</p>
+    </div>
+    <div class="menu-cols">
+      <div class="menu-group menu-bakes">
+        <h3>From the oven</h3>
+        <ul class="price-list">
+          <li><span>Sourdough loaf, white or rye</span><b>€6.50</b></li>
+          <li><span>Brown soda bread</span><b>€5.00</b></li>
+          <li><span>Butter croissant</span><b>€3.40</b></li>
+          <li><span>Almond croissant</span><b>€4.20</b></li>
+          <li><span>Cardamom knot</span><b>€3.80</b></li>
+          <li><span>Cinnamon bun</span><b>€3.90</b></li>
+          <li><span>Buttermilk scone, jam &amp; cream</span><b>€4.50</b></li>
+          <li><span>Seasonal fruit galette, slice</span><b>€5.20</b></li>
+        </ul>
+      </div>
+      <div class="menu-group">
+        <h3>Coffee &amp; tea</h3>
+        <ul class="price-list">
+          <li><span>Espresso</span><b>€2.80</b></li>
+          <li><span>Americano</span><b>€3.30</b></li>
+          <li><span>Flat white</span><b>€3.80</b></li>
+          <li><span>Cappuccino</span><b>€3.90</b></li>
+          <li><span>Hot chocolate</span><b>€4.00</b></li>
+          <li><span>Chai latte</span><b>€4.20</b></li>
+          <li><span>Pot of loose-leaf tea</span><b>€3.50</b></li>
+          <li class="note"><span>Oat or almond milk</span><b>+€0.40</b></li>
+        </ul>
+      </div>
+      <div class="menu-group menu-lunch">
+        <h3>Lunch <small>from 12</small></h3>
+        <ul class="price-list">
+          <li><span>Soup of the day with soda bread</span><b>€7.50</b></li>
+          <li><span>Toasted sourdough, ham, cheddar &amp; mustard</span><b>€9.50</b></li>
+          <li><span>Focaccia, roast veg &amp; basil pesto</span><b>€9.00</b></li>
+        </ul>
+        <p class="allergen">Allergens are listed at the counter. Ask us anything.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" aria-label="Opening hours and location">
+    <div class="hours" id="hours">
+      <h2>Opening hours</h2>
+      <p class="open-now" data-open-now aria-live="polite"></p>
+      <table class="hours-table">
+        <caption class="sr-only">Opening hours by day</caption>
+        <tbody data-hours></tbody>
+      </table>
+    </div>
+    <div class="find" id="find">
+      <h2>Find us</h2>
+      <figure class="map">
+        <svg viewBox="0 0 600 380" role="img" aria-labelledby="map-label">
+          <title id="map-label">Map placeholder showing a pin on a made-up street beside the river</title>
+          <rect width="600" height="380" class="m-land"/>
+          <path class="m-park" d="M430 40h130v90H430z"/>
+          <path class="m-river" d="M-10 250C90 215 170 290 280 255S470 200 610 235v60C480 262 380 320 270 318S80 280-10 312z"/>
+          <g class="m-road">
+            <path d="M0 120h600M0 190h600M120 0v380M300 0v240M470 0v380M300 240l-40 140"/>
+          </g>
+          <g class="m-lane"><path d="M0 60h600M210 0v240M390 0v250M40 0v240M540 130v120"/></g>
+          <g class="m-pin" transform="translate(300 190)">
+            <circle r="34" class="m-pulse"/>
+            <path d="M0-4c-14-16-20-24-20-34a20 20 0 0 1 40 0c0 10-6 18-20 34z" transform="translate(0 4)"/>
+            <circle cy="-34" r="7" class="m-pin-dot"/>
+          </g>
+        </svg>
+        <figcaption>Map placeholder. On a real site this is an embedded Google Map of the shop.</figcaption>
+      </figure>
+      <address>
+        Kittiwake Bakehouse<br>
+        1 Example Lane, Cork <span class="muted">(made-up address)</span>
+      </address>
+      <p class="muted small">Ten minutes' walk from the city centre. Bike racks outside, dogs welcome at the window tables.</p>
+    </div>
+  </section>
+
+  <section class="feed" aria-labelledby="feed-title">
+    <div class="feed-head">
+      <h2 id="feed-title">On the gram</h2>
+      <p class="muted">Example feed. Every photo here was generated for this concept.</p>
+    </div>
+    <ul class="grid">
+      <li><figure><img src="img/g1.webp" alt="Flat white with latte art in a brick red cup" width="600" height="600" loading="lazy"><figcaption>Flat white, the usual</figcaption></figure></li>
+      <li><figure><img src="img/g2.webp" alt="Sourdough loaf cut open showing an airy crumb" width="600" height="600" loading="lazy"><figcaption>Tuesday's rye, cut warm</figcaption></figure></li>
+      <li><figure><img src="img/g3.webp" alt="Floured hands shaping dough on a wooden bench" width="600" height="600" loading="lazy"><figcaption>5.40am, shaping</figcaption></figure></li>
+      <li><figure><img src="img/g4.webp" alt="Buttermilk scones with blackberry jam and cream" width="600" height="600" loading="lazy"><figcaption>Scones, jam first</figcaption></figure></li>
+      <li><figure><img src="img/g5.webp" alt="A window seat on a rainy morning with tea steaming on the sill" width="600" height="600" loading="lazy"><figcaption>Best seat in the house</figcaption></figure></li>
+      <li><figure><img src="img/g6.webp" alt="A tray of golden almond croissants" width="600" height="600" loading="lazy"><figcaption>Almond croissants, out at 7.30</figcaption></figure></li>
+    </ul>
+  </section>
+
+  <section class="hello ground-brick" id="hello" aria-labelledby="hello-title">
+    <div class="hello-copy">
+      <h2 id="hello-title">Order a cake, or just say hello.</h2>
+      <p>Birthday cakes need 48 hours. Bread for your café or office, ask us about a standing order. We reply within a day.</p>
+      <p class="small">Phone <span class="nowrap">021 000 0000</span> <span class="op">(placeholder number)</span></p>
+    </div>
+    <form class="form" data-concept-form novalidate>
+      <div class="field">
+        <label for="c-name">Your name</label>
+        <input id="c-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="c-email">Email</label>
+        <input id="c-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="c-about">What's it about?</label>
+        <select id="c-about" name="about">
+          <option>A celebration cake</option>
+          <option>Bread for my business</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="c-msg">Message</label>
+        <textarea id="c-msg" name="message" rows="4" required></textarea>
+      </div>
+      <button class="btn btn-light" type="submit">Send message</button>
+      <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="wordmark wordmark-small"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M3 17c7-9 12-11 21-3 9-8 14-6 21 3" /></svg> Kittiwake Bakehouse</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

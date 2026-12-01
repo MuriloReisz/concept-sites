@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallowford Plumbing &amp; Heating · Concept site</title>
+<meta name="description" content="Concept website for a made-up Cork plumber and heating engineer: emergency call-outs, boiler repairs, leaks and free quotes. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14268F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23172CA8'/%3E%3Cpath d='M32 10c9 12 15 20 15 28a15 15 0 0 1-30 0c0-8 6-16 15-28z' fill='%23FFC83D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@400..600&display=swap">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Plumber","name":"Tallowford Plumbing & Heating (concept)","description":"Concept site for a made-up plumbing and heating business. Not a real business.","areaServed":"Cork"}
+</script>
+</head>
+<body>
+<a class="skip" href="#triage">Skip to what to do now</a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Tallowford Plumbing and Heating, home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c5 7 9 12 9 17a9 9 0 0 1-18 0c0-5 4-10 9-17z"/></svg>
+    <span>Tallowford<small>Plumbing &amp; Heating</small></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#areas">Areas</a>
+    <a href="#how">How it works</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="bar-call" href="tel:+353210000000" data-fake-call>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    <span>021 000 0000</span>
+  </a>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="live"><span class="pulse" aria-hidden="true"></span>Answering calls now, 7 days</p>
+      <h1 id="hero-title">Leak, burst pipe or no&nbsp;heat? We pick&nbsp;up.</h1>
+      <p class="lede">Emergency plumbing and heating repairs across Cork city and county. A real person answers.</p>
+      <div class="hero-actions">
+        <a class="call-big" href="tel:+353210000000" data-fake-call>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span><small>Call now</small>021 000 0000</span>
+        </a>
+        <a class="btn-ghost" href="#quote">Get a free quote</a>
+      </div>
+      <p class="placeholder-note">Placeholder number for this concept site.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="plate"><img src="img/hero.webp" alt="" width="1344" height="768" fetchpriority="high" data-depth="-0.05"></div>
+      <img class="valve" src="img/valve.webp" alt="" width="534" height="612" data-depth="0.16">
+    </div>
+  </section>
+
+  <!-- Signature: triage. Pick what's happening, get what to do right now. -->
+  <section class="triage" id="triage" aria-labelledby="triage-title">
+    <div class="triage-head">
+      <h2 id="triage-title">What's going on?</h2>
+      <p>Tap the closest match. We'll tell you what to do in the next five minutes, and whether it can wait.</p>
+    </div>
+    <div class="triage-body">
+      <div class="issues" role="radiogroup" aria-label="Choose the problem" data-issues></div>
+      <article class="advice" aria-live="polite" data-advice></article>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <figure class="services-photo">
+      <img src="img/hands.webp" alt="Gloved hands tightening a brass fitting under a sink" width="1344" height="768" loading="lazy">
+    </figure>
+    <div class="services-list">
+      <h2 id="services-title">What we fix, fit and service</h2>
+      <ul>
+        <li><h3>Leaks &amp; burst pipes</h3><p>Found, stopped and repaired properly, including the ones behind walls and under floors.</p></li>
+        <li><h3>Boiler repairs &amp; servicing</h3><p>Gas and oil boilers. Annual services, fault finding, pressure problems, parts.</p></li>
+        <li><h3>Radiators &amp; heating systems</h3><p>Cold spots, noisy pipes, powerflushing, new radiators, smart thermostats.</p></li>
+        <li><h3>Hot water cylinders</h3><p>Immersions, cylinder swaps, pressurised systems and heat pump cylinders.</p></li>
+        <li><h3>Bathrooms &amp; kitchens</h3><p>Taps, toilets, showers, sinks and full first-fix plumbing for renovations.</p></li>
+        <li><h3>Blocked drains &amp; toilets</h3><p>Cleared without the mess, with a camera check if it keeps coming back.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+    <div class="areas-copy">
+      <h2 id="areas-title">Where we cover</h2>
+      <p>We're based in the city, so the closer you are, the faster we're there. Pick your area.</p>
+      <div class="area-picker" data-area-picker></div>
+      <p class="area-answer" aria-live="polite" data-area-answer></p>
+    </div>
+    <div class="rings" data-rings>
+      <svg viewBox="0 0 520 520" role="img" aria-labelledby="rings-title">
+        <title id="rings-title">Coverage rings around Cork city: same day in the city and suburbs, next day within about 25 km, further out by arrangement</title>
+        <circle class="ring ring-3" cx="260" cy="260" r="250"/>
+        <circle class="ring ring-2" cx="260" cy="260" r="190"/>
+        <circle class="ring ring-1" cx="260" cy="260" r="115"/>
+        <circle class="hub" cx="260" cy="260" r="7"/>
+        <text class="hub-label" x="260" y="290" text-anchor="middle">Cork city</text>
+        <g data-ring-towns></g>
+      </svg>
+      <ul class="ring-key">
+        <li><span class="k k1"></span>Same day</li>
+        <li><span class="k k2"></span>Next day</li>
+        <li><span class="k k3"></span>By arrangement</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>You call or send the form</h3><p>Tell us what's happening. Photos help, and we'll ask for them by text.</p></li>
+      <li><span class="n">2</span><h3>A fixed price, before we start</h3><p>We look, explain the fix in plain English and give you one price. No surprises on the bill.</p></li>
+      <li><span class="n">3</span><h3>We fix it, and tidy up</h3><p>Dust sheets down, shoes covered, everything cleared away when we leave.</p></li>
+      <li><span class="n">4</span><h3>Guaranteed work</h3><p>Every repair is guaranteed. If it plays up again, we come back.</p></li>
+    </ol>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>Do you really answer at night?</summary>
+        <p>Yes. Out-of-hours calls go to whoever's on call that night. For a real emergency (water coming through a ceiling, no heat with a baby or an elderly person in the house) we come out the same night.</p>
+      </details>
+      <details>
+        <summary>Is there a call-out charge?</summary>
+        <p>There's a fixed call-out fee that covers the first half hour, and we tell you what it is on the phone before anyone gets in the van. On a real site the figure would sit right here.</p>
+      </details>
+      <details>
+        <summary>Can you work on gas boilers?</summary>
+        <p>Gas work in Ireland has to be done by a Registered Gas Installer (RGI), and ours is. You'll get a certificate for any new gas installation.</p>
+      </details>
+      <details>
+        <summary>I smell gas. Should I call you?</summary>
+        <p>No, not first. Leave the building, don't touch switches, and call the Gas Networks Ireland 24-hour emergency line on 1800 20 50 50. Once it's made safe, we can repair the appliance.</p>
+      </details>
+      <details>
+        <summary>Do you do landlord and rental jobs?</summary>
+        <p>We do. We can meet tenants on site, send photos and a written report, and invoice the landlord or agent directly.</p>
+      </details>
+      <details>
+        <summary>How do I pay?</summary>
+        <p>Card on the day, or bank transfer against an invoice for bigger jobs. We don't ask for money up front on repairs.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="quote-copy">
+      <h2 id="quote-title">Get a free quote</h2>
+      <p>For anything that isn't an emergency. We reply the same working day with a price or a time to come and look.</p>
+      <p class="quote-or">Water coming through the ceiling? Don't fill in a form. <a href="tel:+353210000000" data-fake-call>Call 021 000 0000</a>.</p>
+    </div>
+    <form class="form" data-concept-form novalidate>
+      <div class="field">
+        <label for="q-name">Name</label>
+        <input id="q-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="q-phone">Phone</label>
+        <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+      </div>
+      <div class="field">
+        <label for="q-area">Area</label>
+        <select id="q-area" name="area" data-area-select required>
+          <option value="">Choose your area</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="q-job">Type of job</label>
+        <select id="q-job" name="job">
+          <option>Leak or burst pipe</option>
+          <option>Boiler repair or service</option>
+          <option>Radiators or heating</option>
+          <option>Hot water cylinder</option>
+          <option>Bathroom or kitchen</option>
+          <option>Blocked drain or toilet</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <fieldset class="field field-wide urgency">
+        <legend>How soon?</legend>
+        <label><input type="radio" name="when" value="today" checked> Today</label>
+        <label><input type="radio" name="when" value="week"> This week</label>
+        <label><input type="radio" name="when" value="flex"> I'm flexible</label>
+      </fieldset>
+      <div class="field field-wide">
+        <label for="q-desc">What's happening?</label>
+        <textarea id="q-desc" name="description" rows="4" required placeholder="e.g. Radiator in the back bedroom is cold at the top, boiler pressure keeps dropping"></textarea>
+      </div>
+      <div class="form-foot">
+        <button class="btn-solid" type="submit">Send my request</button>
+        <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="brand brand-foot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c5 7 9 12 9 17a9 9 0 0 1-18 0c0-5 4-10 9-17z"/></svg> Tallowford Plumbing &amp; Heating</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a class="dock-call" href="tel:+353210000000" data-fake-call>Call now</a>
+  <a class="dock-quote" href="#quote">Free quote</a>
+</nav>
+
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+<script src="main.js" defer></script>
+</body>
+</html>
