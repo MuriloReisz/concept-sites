@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murmora · AI receptionist · Concept site</title>
+<meta name="description" content="Concept landing page for Murmora, a made-up AI receptionist for small businesses. Built by Murilo Reis as a portfolio piece. Not a real product or business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0C0E0D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230C0E0D'/%3E%3Cg stroke='%23D4F45A' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M17 26v12M25 20v24M33 14v36M41 22v20M49 28v8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Murmora (concept)","applicationCategory":"BusinessApplication","description":"Concept site for a made-up AI receptionist. Not a real product."}
+</script>
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the live demo</a>
+
+<header class="top" data-top>
+  <a class="wordmark" href="#top" aria-label="Murmora, home">
+    <svg viewBox="0 0 40 32" aria-hidden="true"><path d="M6 13v6M13 9v14M20 4v24M27 10v12M34 14v4"/></svg>
+    <span>murmora</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn--sm" href="#start">Start free trial</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- Hero. Planes, back to front: sound rings (canvas), headline, call console, floating result cards. -->
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="rings" data-rings data-depth="0.12" aria-hidden="true"></canvas>
+
+    <div class="hero-copy" data-depth="0.04">
+      <h1 id="hero-title">Every call answered. <em>Even the ones at&nbsp;2am.</em></h1>
+      <p class="lede">Murmora picks up when your hands are full, books the job and texts you the gist.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#start">Start free trial</a>
+        <button class="btn btn--ghost" type="button" data-replay>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+          Play a call
+        </button>
+      </div>
+    </div>
+
+    <div class="stage" id="demo" data-depth="-0.03">
+      <div class="console" role="region" aria-label="Live demo of an example call">
+        <div class="console-head">
+          <div class="tabs" role="tablist" aria-label="Pick a business">
+            <button role="tab" aria-selected="true" data-scenario="salon">Hair salon</button>
+            <button role="tab" aria-selected="false" data-scenario="garage">Garage</button>
+            <button role="tab" aria-selected="false" data-scenario="dental">Dental clinic</button>
+          </div>
+          <span class="live" data-live><i></i><span data-live-label>Ringing</span></span>
+        </div>
+        <div class="caller">
+          <div class="avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+          </div>
+          <div>
+            <p class="caller-biz" data-biz>Lark &amp; Comb</p>
+            <p class="caller-num mono">Incoming · +353 00 000 0000 <span class="fine">(placeholder)</span></p>
+          </div>
+          <span class="timer mono" data-timer>00:00</span>
+        </div>
+        <canvas class="wave" data-wave aria-hidden="true"></canvas>
+        <ol class="transcript" data-transcript aria-live="polite"></ol>
+      </div>
+
+      <div class="card card--booking" data-depth="-0.07" data-card>
+        <p class="card-kicker mono" data-card-title>New booking</p>
+        <dl class="fields" data-fields></dl>
+      </div>
+
+      <div class="card card--sms" data-depth="-0.12" data-sms>
+        <p class="card-kicker mono">Text to you</p>
+        <p class="sms" data-sms-text>Waiting for the call to finish.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tension: an example day, scrubbed by scroll. -->
+  <section class="day" id="day" aria-labelledby="day-title" data-day>
+    <div class="day-pin">
+      <div class="day-copy">
+        <h2 id="day-title" class="day-h">
+          <span class="day-h1">Nine calls came in while your hands were&nbsp;full.</span>
+          <span class="day-h2">Murmora took all&nbsp;nine.</span>
+        </h2>
+        <p class="day-sub muted">An example day at a one-chair salon, 8am to 9pm. Shaded blocks are time with a client.</p>
+      </div>
+      <div class="timeline" data-timeline aria-hidden="true">
+        <div class="axis" data-axis></div>
+        <div class="sweep" data-sweep></div>
+      </div>
+      <ul class="tally" data-tally>
+        <li><b>5</b> booked</li>
+        <li><b>2</b> questions answered</li>
+        <li><b>1</b> rescheduled</li>
+        <li><b>1</b> message taken</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Substance: what it does, each shown as a working piece of the product. -->
+  <section class="does" id="how" aria-labelledby="does-title">
+    <div class="does-head">
+      <h2 id="does-title">It works the phone the way you&nbsp;would.</h2>
+      <p class="muted">Tell it how your business runs once. It handles the calls from then on, and tells you what happened.</p>
+    </div>
+
+    <div class="bento">
+      <article class="panel panel--teach">
+        <h3>Answers from your own notes</h3>
+        <p class="muted">Prices, hours, parking, what you do and don't do. Write it like you'd tell a new hire.</p>
+        <div class="teach">
+          <div class="teach-row"><span class="q">Do you take walk-ins?</span><span class="a">Saturdays before 11 only.</span></div>
+          <div class="teach-row"><span class="q">How much is a full head of colour?</span><span class="a">From €85, depends on length.</span></div>
+          <div class="teach-row"><span class="q">Is there parking?</span><span class="a">Two spaces round the back.</span></div>
+          <div class="teach-row teach-row--new"><span class="q">Add a question</span><span class="a mono">+</span></div>
+        </div>
+      </article>
+
+      <article class="panel panel--cal">
+        <h3>Books straight into your calendar</h3>
+        <p class="muted">Google, Outlook or the booking app you already use. It only offers slots you've left open.</p>
+        <div class="week" aria-hidden="true">
+          <span class="d">Mon</span><span class="d">Tue</span><span class="d">Wed</span><span class="d">Thu</span><span class="d">Fri</span>
+          <i class="s" style="--c:1;--r:1;--h:2"></i>
+          <i class="s" style="--c:2;--r:2;--h:3"></i>
+          <i class="s s--new" style="--c:4;--r:5;--h:2"><b>Aoife</b></i>
+          <i class="s" style="--c:3;--r:1;--h:2"></i>
+          <i class="s" style="--c:5;--r:3;--h:2"></i>
+          <i class="s s--new" style="--c:1;--r:4;--h:2"><b>Declan</b></i>
+          <i class="s" style="--c:2;--r:6;--h:1"></i>
+          <i class="s" style="--c:5;--r:6;--h:1"></i>
+        </div>
+      </article>
+
+      <article class="panel panel--gist">
+        <h3>Texts you the gist, not a voicemail</h3>
+        <p class="muted">One line per call, as it happens. Read it between clients.</p>
+        <ul class="gist">
+          <li><span class="mono">09:21</span> Booked: Aoife, cut &amp; colour, Thu 4:30.</li>
+          <li><span class="mono">10:06</span> Answered: price of balayage. No booking yet.</li>
+          <li><span class="mono">12:15</span> Message: supplier says the delivery is a day late.</li>
+          <li><span class="mono">15:41</span> Moved: Ruth's trim from Fri to Sat 10:00.</li>
+        </ul>
+      </article>
+
+      <article class="panel panel--handoff">
+        <h3>Knows when to pass the phone</h3>
+        <p class="muted">Pick what should ring through to you. Everything else, it handles.</p>
+        <ul class="rules">
+          <li><label><span>Urgent or in pain</span><input type="checkbox" role="switch" checked></label></li>
+          <li><label><span>Caller asks for a person</span><input type="checkbox" role="switch" checked></label></li>
+          <li><label><span>Complaints</span><input type="checkbox" role="switch"></label></li>
+          <li><label><span>Suppliers</span><input type="checkbox" role="switch"></label></li>
+        </ul>
+      </article>
+    </div>
+
+    <ol class="steps">
+      <li><span class="mono">1</span><div><h3>Forward your number</h3><p class="muted">Keep the number your customers know. Calls you don't pick up within a few rings go to Murmora.</p></div></li>
+      <li><span class="mono">2</span><div><h3>Teach it your business</h3><p class="muted">Paste your price list and answer ten questions. About twenty minutes.</p></div></li>
+      <li><span class="mono">3</span><div><h3>Choose what it can book</h3><p class="muted">Connect your calendar and say which services and staff it can fill.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- Range: pricing on a light ground. -->
+  <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+    <div class="pricing-head">
+      <h2 id="pricing-title">Cheaper than one missed&nbsp;job.</h2>
+      <div class="billing" role="group" aria-label="Billing period">
+        <button type="button" aria-pressed="true" data-billing="month">Monthly</button>
+        <button type="button" aria-pressed="false" data-billing="year">Yearly <span>2 months free</span></button>
+      </div>
+    </div>
+
+    <div class="plans">
+      <article class="plan">
+        <h3>Solo</h3>
+        <p class="plan-for muted">One person, one phone.</p>
+        <p class="price"><span class="cur">€</span><span data-price data-month="29" data-year="24">29</span><span class="per">/ month</span></p>
+        <ul>
+          <li>100 answered calls a month</li>
+          <li>One calendar</li>
+          <li>Text summaries</li>
+        </ul>
+        <a class="btn btn--line" href="#start">Start free trial</a>
+      </article>
+      <article class="plan plan--pick">
+        <p class="pick mono">Most shops pick this</p>
+        <h3>Shop</h3>
+        <p class="plan-for">A small team with a busy line.</p>
+        <p class="price"><span class="cur">€</span><span data-price data-month="69" data-year="57">69</span><span class="per">/ month</span></p>
+        <ul>
+          <li>400 answered calls a month</li>
+          <li>Up to 6 staff calendars</li>
+          <li>Text and email summaries</li>
+          <li>Ring-through rules</li>
+        </ul>
+        <a class="btn btn--dark" href="#start">Start free trial</a>
+      </article>
+      <article class="plan">
+        <h3>Busy</h3>
+        <p class="plan-for muted">Several lines or locations.</p>
+        <p class="price"><span class="cur">€</span><span data-price data-month="149" data-year="124">149</span><span class="per">/ month</span></p>
+        <ul>
+          <li>1,200 answered calls a month</li>
+          <li>Up to 3 numbers</li>
+          <li>Call recordings, 30 days</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn btn--line" href="#start">Start free trial</a>
+      </article>
+    </div>
+    <p class="fine pricing-note">Example pricing for a concept product. Prices exclude VAT. Every plan starts with 14 days free.</p>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions owners ask&nbsp;first</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Will callers know they're talking to an AI?</summary>
+        <p>Yes. It says so at the start of every call. Most callers just want the slot booked, and it's quick about it.</p>
+      </details>
+      <details>
+        <summary>Do I need a new phone number?</summary>
+        <p>No. You forward your existing number when you're busy or closed, and turn forwarding off any time.</p>
+      </details>
+      <details>
+        <summary>What if someone wants a real person?</summary>
+        <p>It puts them through to you, or takes a message and texts it to you straight away. You decide which in your ring-through rules.</p>
+      </details>
+      <details>
+        <summary>Does it understand Irish accents?</summary>
+        <p>It's built and tested on calls from around Ireland, fast talkers and bad signal included. If it isn't sure, it asks again rather than guessing.</p>
+      </details>
+      <details>
+        <summary>Where are the calls stored?</summary>
+        <p>In this concept: on servers in the EU, with recordings deleted after 30 days. You can export or delete everything from your account.</p>
+      </details>
+      <details>
+        <summary>Can I cancel?</summary>
+        <p>Any time, from your account. No contract, no phone call needed.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Commitment: the sign-up form. -->
+  <section class="start" id="start" aria-labelledby="start-title">
+    <div class="start-copy">
+      <h2 id="start-title">Next time it rings, you're&nbsp;covered.</h2>
+      <p>Fourteen days free. Set up in an afternoon. No card needed to try it.</p>
+    </div>
+    <form class="form" data-concept-form novalidate>
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-biz">Business name</label>
+        <input id="f-biz" name="business" autocomplete="organization" required>
+      </div>
+      <div class="field">
+        <label for="f-type">What kind of business?</label>
+        <select id="f-type" name="type" required>
+          <option value="">Choose one</option>
+          <option>Salon or barber</option>
+          <option>Garage</option>
+          <option>Clinic</option>
+          <option>Trades</option>
+          <option>Restaurant or takeaway</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      </div>
+      <button class="btn btn--dark btn--wide" type="submit">Start free trial</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="wordmark" href="#top" aria-label="Murmora, back to top">
+    <svg viewBox="0 0 40 32" aria-hidden="true"><path d="M6 13v6M13 9v14M20 4v24M27 10v12M34 14v4"/></svg>
+    <span>murmora</span>
+  </a>
+  <p class="fine">hello@example.com · +353 00 000 0000 (placeholders)</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

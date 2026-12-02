@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltrann House · West Cork · Concept site</title>
+<meta name="description" content="Concept website for Saltrann House, a made-up coastal retreat on the West Cork coast. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E7EAE4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315201E'/%3E%3Cpath d='M10 40c6-5 10-5 14 0s10 5 14 0 10-5 16 0' fill='none' stroke='%23E7EAE4' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='24' r='6' fill='%23E2B866'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="img/hero-sky.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-land.webp">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Hotel","name":"Saltrann House (concept)","description":"Concept site for a made-up coastal retreat. Not a real business."}
+</script>
+</head>
+<body>
+<a class="skip" href="#enquire">Skip to the booking enquiry</a>
+
+<header class="top" data-top>
+  <a class="wordmark" href="#top" aria-label="Saltrann House, home">Saltrann</a>
+  <nav aria-label="Main">
+    <a href="#rooms">Rooms</a>
+    <a href="#table">The table</a>
+    <a href="#coast">The coast</a>
+    <a class="enquire-link" href="#enquire">Enquire</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- Act 1, arrival. Planes back to front: sky, wordmark, headland with the house, mist, grasses. -->
+  <section class="hero" aria-labelledby="hero-title" data-hero>
+    <div class="hero-pin">
+      <div class="plane plane--sky" data-plane="sky"><img src="img/hero-sky.webp" width="1920" height="1097" alt=""></div>
+      <h1 id="hero-title" class="hero-word plane" data-plane="word"><span>Saltrann</span></h1>
+      <div class="plane plane--land" data-plane="land"><img src="img/hero-land.webp" width="1920" height="1097" alt="A long whitewashed stone house with lit windows on a grassy headland above the Atlantic at dusk"></div>
+      <div class="plane plane--mist" data-plane="mist" aria-hidden="true"></div>
+      <div class="plane plane--grass" data-plane="grass" aria-hidden="true"><img src="img/hero-grass.webp" width="1600" height="914" alt=""></div>
+      <div class="hero-foot" data-plane="foot">
+        <p class="hero-line">Nine rooms at the end of the road, on the West Cork&nbsp;coast.</p>
+        <a class="btn" href="#enquire">Enquire</a>
+      </div>
+      <p class="hero-beat" data-plane="beat" aria-hidden="true">Leave the car. You won't need it again until&nbsp;Sunday.</p>
+    </div>
+  </section>
+
+  <!-- Act 2, the road in. A slit of the lane opens to full bleed. -->
+  <section class="road" aria-labelledby="road-title" data-road>
+    <div class="road-pin">
+      <figure class="road-frame" data-road-frame>
+        <img src="img/arrival.webp" width="1920" height="1097" loading="lazy" alt="A narrow lane between dry stone walls and red fuchsia, running down to the sea at dusk">
+      </figure>
+      <div class="road-copy" data-road-copy>
+        <h2 id="road-title">The road narrows, the hedges turn to fuchsia, and then there's only the&nbsp;sea.</h2>
+        <p>Saltrann is an old farmhouse and its barns on a headland of its own. No town in sight, no telly in the rooms, a fire lit most evenings of the&nbsp;year.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Act 3, rooms. Pinned horizontal travel on desktop, a swipe rail on phones. -->
+  <section class="rooms" id="rooms" aria-labelledby="rooms-title" data-rooms>
+    <div class="rooms-pin">
+      <div class="rooms-head">
+        <h2 id="rooms-title">Nine rooms, four&nbsp;kinds.</h2>
+        <p class="muted">Every one looks at the water. Breakfast is in the price, and so is the&nbsp;quiet.</p>
+      </div>
+      <div class="rail" data-rail>
+        <article class="room">
+          <img src="img/room-lantern.webp" width="1200" height="686" loading="lazy" alt="Whitewashed bedroom with a deep window seat looking out to a grey sea">
+          <div class="room-text">
+            <h3>The Lantern Rooms</h3>
+            <p>A window seat deep enough to sleep in, facing west for the last of the&nbsp;light.</p>
+            <p class="rate">Four rooms · from €340 a night</p>
+          </div>
+        </article>
+        <article class="room">
+          <img src="img/room-loft.webp" width="1200" height="686" loading="lazy" alt="Loft bedroom under old timber beams with a copper bath by a sea window">
+          <div class="room-text">
+            <h3>The Loft</h3>
+            <p>Up in the old hayloft, under the beams, with a copper bath at the&nbsp;window.</p>
+            <p class="rate">One room · from €460 a night</p>
+          </div>
+        </article>
+        <article class="room">
+          <img src="img/room-snug.webp" width="1200" height="686" loading="lazy" alt="Small whitewashed bedroom with a lit wood stove and a sheepskin on a chair">
+          <div class="room-text">
+            <h3>The Snugs</h3>
+            <p>Small, thick-walled and warm, with a stove for the nights the weather comes&nbsp;in.</p>
+            <p class="rate">Three rooms · from €280 a night</p>
+          </div>
+        </article>
+        <article class="room">
+          <img src="img/room-garden.webp" width="1200" height="686" loading="lazy" alt="Garden suite with glass doors open to a walled garden and the sea beyond">
+          <div class="room-text">
+            <h3>The Garden Suite</h3>
+            <p>Glass doors onto the walled garden. Step out barefoot with your&nbsp;coffee.</p>
+            <p class="rate">One suite · from €520 a night</p>
+          </div>
+        </article>
+      </div>
+      <p class="fine rooms-note">Example rates for a concept site.</p>
+    </div>
+  </section>
+
+  <!-- Act 4, the table. Quiet, editorial, before the peak. -->
+  <section class="table" id="table" aria-labelledby="table-title">
+    <figure class="table-plate" data-drift="0.06">
+      <img src="img/food-plate.webp" width="1000" height="1000" loading="lazy" alt="Seared scallops with sea herbs and brown butter on a speckled stoneware plate">
+    </figure>
+    <div class="table-copy">
+      <h2 id="table-title">One table, one sitting, whatever came in off the&nbsp;boats.</h2>
+      <p class="muted">Dinner is at eight, at the long table in the old kitchen. Seven courses, written at four o'clock each&nbsp;afternoon.</p>
+      <ol class="menu" aria-label="An example evening menu">
+        <li><span>Brown bread, cultured butter, dillisk</span></li>
+        <li><span>Scallops, sea herbs, brown butter</span></li>
+        <li><span>Hake, mussels, cider and leek</span></li>
+        <li><span>Lamb from up the hill, turnip, mint</span></li>
+        <li><span>Carrageen, rhubarb, oat crumb</span></li>
+      </ol>
+      <p class="fine">An example evening. The real one depends on the weather.</p>
+    </div>
+    <figure class="table-room" data-drift="-0.04">
+      <img src="img/food-table.webp" width="1344" height="768" loading="lazy" alt="A long candlelit table set for dinner in a stone-walled room, the sea at dusk outside">
+    </figure>
+  </section>
+
+  <!-- Act 5, the peak. Scroll sets the hour on the coast. -->
+  <section class="coast" id="coast" aria-labelledby="coast-title" data-coast>
+    <div class="coast-pin">
+      <div class="coast-img" data-coast-img>
+        <img src="img/coast.webp" width="1920" height="1097" loading="lazy" alt="Wild coastline below the house: rocky coves, a sea stack and a small sandy cove under green cliffs">
+      </div>
+      <div class="grade grade--dawn" data-grade="dawn" aria-hidden="true"></div>
+      <div class="grade grade--gold" data-grade="gold" aria-hidden="true"></div>
+      <div class="grade grade--night" data-grade="night" aria-hidden="true"></div>
+      <svg class="arc" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M40 290 Q500 -150 960 290" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 8" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <span class="sun" data-sun aria-hidden="true"></span>
+      <div class="coast-copy">
+        <h2 id="coast-title" class="coast-title">A day on the&nbsp;headland</h2>
+        <p class="clock" data-clock aria-hidden="true">06:40</p>
+        <ol class="hours" data-hours>
+          <li><b>06:40</b> First light over the cove. The kettle's on in the boot room.</li>
+          <li><b>07:30</b> A swim off the rocks below the house, towels warm by the stove.</li>
+          <li><b>10:00</b> Breakfast until it's finished. Nobody's counting.</li>
+          <li><b>13:00</b> The cliff path to the old signal tower and back by the strand.</li>
+          <li><b>17:30</b> Kayaks out on the slack tide, seals usually along for it.</li>
+          <li><b>21:30</b> The fire's lit in the long room. The sea goes on without you.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Act 6, commitment. -->
+  <section class="enquire" id="enquire" aria-labelledby="enquire-title">
+    <div class="enquire-copy">
+      <h2 id="enquire-title">Ask about your&nbsp;dates.</h2>
+      <p>Tell us when you'd like to come and who's coming. We'll write back within a day with what's free and what the weather's likely to&nbsp;do.</p>
+      <p class="contact">hello@example.com<br>+353 00 000 0000<br><span class="fine">Placeholder details for this concept site.</span></p>
+    </div>
+    <form class="form" data-concept-form novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="f-in">Arriving</label>
+          <input id="f-in" name="arrive" type="date" required>
+        </div>
+        <div class="field">
+          <label for="f-nights">Nights</label>
+          <select id="f-nights" name="nights" required>
+            <option value="">Choose</option>
+            <option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="f-room">Room</label>
+          <select id="f-room" name="room" required>
+            <option value="">Choose a room</option>
+            <option>A Lantern Room</option>
+            <option>The Loft</option>
+            <option>A Snug</option>
+            <option>The Garden Suite</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-guests">Guests</label>
+          <select id="f-guests" name="guests" required>
+            <option value="">Choose</option>
+            <option>1</option><option>2</option><option>3 (Garden Suite)</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      </div>
+      <div class="field">
+        <label for="f-note">Anything we should know? <span class="opt">Optional</span></label>
+        <textarea id="f-note" name="note" rows="3"></textarea>
+      </div>
+      <button class="btn btn--wide" type="submit">Send enquiry</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="wordmark">Saltrann</span>
+  <p class="fine">West Cork, Ireland. Every photo on this page was generated for this concept.</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
