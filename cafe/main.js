@@ -105,8 +105,10 @@
         const b = BAKES[nextIdx];
         line.innerHTML = `<span>Next out of the oven: <b>${b.name}</b>, in ${wait(b.at - min)}</span>`;
       } else {
-        const nd = bakingToday ? day : nextOpenDay(day);
-        line.innerHTML = `<span>Ovens are off. First bake <b>${DAYS[nd - 1]} at ${fmt(BAKES[0].at)}</b></span>`;
+        // Today's last batch is out (or we're closed): point to the next open day, never back to today.
+        const nd = nextOpenDay(day);
+        const lead = bakingToday ? "All of today's bakes are out." : "Ovens are off.";
+        line.innerHTML = `<span>${lead} First bake <b>${DAYS[nd - 1]} at ${fmt(BAKES[0].at)}</b></span>`;
       }
     }
   }
