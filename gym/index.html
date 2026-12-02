@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dornóg Boxing &amp; Strength · Cork · Concept site</title>
+<meta name="description" content="Concept website for Dornóg, a made-up boxing and strength gym in Cork. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E0E0D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230E0E0D'/%3E%3Crect x='14' y='14' width='36' height='36' fill='%23D63A2B'/%3E%3Cpath d='M22 22h10c8 0 12 4 12 10s-4 10-12 10H22z' fill='%230E0E0D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Archivo:wght@400;500;600;800&family=Permanent+Marker&display=swap">
+<link rel="preload" as="image" href="img/hero-bg.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-boxer.webp">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Dornóg Boxing & Strength (concept)","description":"Concept site for a made-up boxing and strength gym. Not a real business."}
+</script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the class finder</a>
+
+<!-- The loud bar: wordmark and the free session at the same weight, with what's next on the board in between. -->
+<header class="bar" data-bar>
+  <a class="mark" href="#top" aria-label="Dornóg, back to the top">Dornóg</a>
+  <p class="ticker" data-ticker aria-live="off"><span class="ticker-k">Next on the board</span> <span data-ticker-text>Boxing Basics</span></p>
+  <nav aria-label="Main">
+    <a href="#board">Classes</a>
+    <a href="#join">Prices</a>
+    <a class="bar-cta" href="#book">Free first session</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- Cut 1: the hero. Planes back to front: the empty gym, the name, the boxer, a heavy bag, chalk in the air. -->
+  <section class="hero" aria-labelledby="hero-title" data-hero>
+    <div class="plane plane--room" data-plane="room"><img src="img/hero-bg.webp" width="1920" height="1097" alt=""></div>
+    <h1 id="hero-title" class="hero-word plane" data-plane="word">Dornóg</h1>
+    <div class="plane plane--boxer" data-plane="boxer"><img src="img/hero-boxer.webp" width="652" height="1500" alt="A woman boxer in red gloves standing in her guard"></div>
+    <div class="plane plane--bag" data-plane="bag" aria-hidden="true"><img src="img/hero-bag.webp" width="177" height="1000" alt=""></div>
+    <canvas class="plane plane--chalk" data-chalk aria-hidden="true"></canvas>
+    <div class="hero-foot" data-plane="foot">
+      <p class="hero-line">Boxing and barbells in an old warehouse by the river in Cork. Your first session is&nbsp;free.</p>
+      <a class="btn btn--red" href="#board">Find your class</a>
+    </div>
+  </section>
+
+  <!-- Cut 2 -->
+  <section class="cut cut--dawn" aria-labelledby="dawn-title" data-cut>
+    <figure class="cut-photo"><img src="img/dawn.webp" width="1920" height="1097" loading="lazy" alt="An early strength class, four people deadlifting barbells side by side under tall warehouse windows"></figure>
+    <div class="cut-copy">
+      <h2 id="dawn-title"><span class="big" data-slam>06:15</span><span class="sub">The doors open before the city&nbsp;does.</span></h2>
+      <p>The first class is done and showered before most of Cork is in traffic. There's a later one too. Nobody's checking which you&nbsp;pick.</p>
+    </div>
+  </section>
+
+  <!-- Cut 3 -->
+  <section class="cut cut--hit" aria-labelledby="hit-title" data-cut>
+    <h2 id="hit-title" class="big" data-slam>Hit.</h2>
+    <figure class="cut-photo"><img src="img/hit.webp" width="1344" height="768" loading="lazy" alt="A red boxing glove landing on a coach's black focus mitt"></figure>
+    <p class="cut-text">Boxing, taught properly. Footwork first, then the jab, then everything else. Nobody spars until they ask to, and plenty never&nbsp;do.</p>
+  </section>
+
+  <!-- Cut 4 -->
+  <section class="cut cut--lift" aria-labelledby="lift-title" data-cut>
+    <figure class="cut-photo"><img src="img/lift.webp" width="1344" height="768" loading="lazy" alt="A lifter gripping a barbell before a deadlift, chalk dust rising in the window light"></figure>
+    <h2 id="lift-title" class="big" data-slam>Lift.</h2>
+    <p class="cut-text">Barbells, coached. Groups of eight at most, a programme written down, and someone watching every rep until you don't need them&nbsp;to.</p>
+  </section>
+
+  <!-- Cut 5 -->
+  <section class="cut cut--breathe" aria-labelledby="breathe-title" data-cut>
+    <h2 id="breathe-title" class="big" data-slam>Breathe.</h2>
+    <p class="cut-text">Conditioning that's hard and short. Sleds, bikes, ropes. Forty minutes, then&nbsp;home.</p>
+    <figure class="cut-photo"><img src="img/ropes.webp" width="1344" height="768" loading="lazy" alt="A woman with short grey hair working heavy battle ropes, the roller door open behind her to a rainy morning"></figure>
+  </section>
+
+  <!-- Cut 6, the peak: the coach's whiteboard. Pick what you want and when you can come; the board gets marked up. -->
+  <section class="board-act" id="board" aria-labelledby="board-title">
+    <div class="board-side">
+      <h2 id="board-title">Find your class on the&nbsp;board.</h2>
+      <fieldset class="pick" data-pick="goal">
+        <legend>I want to</legend>
+        <button type="button" aria-pressed="false" data-val="box">Learn to box</button>
+        <button type="button" aria-pressed="false" data-val="strong">Get strong</button>
+        <button type="button" aria-pressed="false" data-val="fit">Get fitter</button>
+        <button type="button" aria-pressed="false" data-val="teen">Bring a teen (12 to 16)</button>
+      </fieldset>
+      <fieldset class="pick" data-pick="when">
+        <legend>I can come</legend>
+        <button type="button" aria-pressed="false" data-val="early">Before work</button>
+        <button type="button" aria-pressed="false" data-val="lunch">At lunch</button>
+        <button type="button" aria-pressed="false" data-val="evening">After work</button>
+        <button type="button" aria-pressed="false" data-val="weekend">Weekends</button>
+      </fieldset>
+      <p class="verdict" data-verdict role="status" aria-live="polite">Pick one of each. The coach marks up the board for&nbsp;you.</p>
+      <a class="btn btn--red verdict-btn" href="#book" data-verdict-btn hidden>Book that one free</a>
+      <p class="fine">Example timetable for a concept site.</p>
+    </div>
+    <div class="board" data-board aria-label="Example weekly timetable">
+      <!-- Filled from the timetable in main.js so the picker, the ticker and the form share one source. -->
+      <noscript><p class="board-noscript">Mon to Fri: 06:15, 12:30, 18:30 and 19:30. Saturday mornings and Sunday open gym.</p></noscript>
+    </div>
+  </section>
+
+  <!-- Cut 7: who's in the room, said plainly. -->
+  <section class="cut cut--room" aria-labelledby="room-title" data-cut>
+    <h2 id="room-title" class="room-h">Who trains&nbsp;here</h2>
+    <ul class="room-list">
+      <li data-slam>Nurses off nights.</li>
+      <li data-slam>People who haven't run since&nbsp;school.</li>
+      <li data-slam>A handful who&nbsp;fight.</li>
+      <li data-slam>Mostly people who wanted somewhere honest to&nbsp;train.</li>
+    </ul>
+    <p class="cut-text">No contracts, no mirrors on every wall, and music at a volume you can talk&nbsp;over.</p>
+  </section>
+
+  <!-- Cut 8: prices as a ledger, not cards. -->
+  <section class="join" id="join" aria-labelledby="join-title" data-cut>
+    <h2 id="join-title">What it&nbsp;costs.</h2>
+    <dl class="ledger">
+      <div><dt>First session</dt><dd><b>Free</b> <span>Any class on the board, once.</span></dd></div>
+      <div><dt>Drop in</dt><dd><b>€15</b> <span>One class, pay at the door.</span></dd></div>
+      <div><dt>Ten-class card</dt><dd><b>€110</b> <span>Use them inside three months.</span></dd></div>
+      <div><dt>Unlimited</dt><dd><b>€99</b> <span>A month. Stop with a month's notice.</span></dd></div>
+      <div><dt>Juniors, 12 to 16</dt><dd><b>€40</b> <span>A month, Saturdays.</span></dd></div>
+    </dl>
+    <p class="fine">Example prices for a concept site.</p>
+  </section>
+
+  <!-- Cut 9, the close: full-bleed red, the one action. -->
+  <section class="book" id="book" aria-labelledby="book-title">
+    <div class="book-copy">
+      <h2 id="book-title" class="big">First one's free. Bring&nbsp;water.</h2>
+      <p>Tell us which class and we'll have a coach waiting for you at the door. Wraps and gloves are on&nbsp;us.</p>
+      <p class="contact">hello@example.com · +353 00 000 0000<br><span class="fine">Placeholder details for this concept site.</span></p>
+    </div>
+    <form class="form" data-concept-form novalidate>
+      <div class="field">
+        <label for="f-class">Class</label>
+        <select id="f-class" name="class" required data-class-select>
+          <option value="">Choose a class</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-before">Done any boxing or lifting before?</label>
+        <select id="f-before" name="experience" required>
+          <option value="">Choose one</option>
+          <option>Never</option>
+          <option>A bit, a while ago</option>
+          <option>Yes, I train now</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      </div>
+      <button class="btn btn--ink btn--wide" type="submit">Book my free session</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="mark">Dornóg</span>
+  <p class="fine">Unit 7, Kilnyard Lane, Cork (a made-up address). The name plays on <i>dorn</i>, Irish for fist. Every photo on this page was generated for this concept.</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

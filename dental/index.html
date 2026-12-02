@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewell Dental · Family dentist · Concept site</title>
+<meta name="description" content="Concept website for Tidewell Dental, a made-up family dental clinic in Ireland. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6F1EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2317343A'/%3E%3Cpath d='M14 36c5-4 9-4 13 0s8 4 13 0 7-4 10-1' fill='none' stroke='%23F6F1EA' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M14 26c5-4 9-4 13 0s8 4 13 0 7-4 10-1' fill='none' stroke='%239CC5B8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..600,100&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="preload" as="image" href="img/hero-room.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-dentist.webp">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Tidewell Dental (concept)","description":"Concept site for a made-up family dental clinic. Not a real business."}
+</script>
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+
+<header class="top" data-top>
+  <a class="wordmark" href="#top" aria-label="Tidewell Dental, home">
+    <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 16c4-3 7-3 10 0s7 3 10 0 7-3 10 0 4 2 6 1"/><path d="M2 8c4-3 7-3 10 0s7 3 10 0 7-3 10 0 4 2 6 1"/></svg>
+    <span>Tidewell</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#visit">First visit</a>
+    <a href="#treatments">Treatments</a>
+    <a href="#families">Families</a>
+    <a class="top-book" href="#book">Book a visit</a>
+  </nav>
+  <button class="calm-switch calm-switch--top" type="button" role="switch" aria-checked="false" data-calm-switch>
+    <span class="calm-track" aria-hidden="true"><i></i></span>
+    <span class="calm-label">I'm nervous</span>
+  </button>
+</header>
+
+<main id="top">
+  <!-- Act 1, welcome. Planes back to front: the room, window light, the dentist, a eucalyptus branch close to the lens. -->
+  <section class="hero" aria-labelledby="hero-title" data-hero>
+    <div class="hero-pin">
+      <div class="plane plane--room" data-plane="room"><img src="img/hero-room.webp" width="1920" height="1097" alt=""></div>
+      <div class="plane plane--light" data-plane="light" aria-hidden="true"></div>
+      <div class="plane plane--wash" aria-hidden="true"></div>
+      <div class="plane plane--dentist" data-plane="dentist"><img src="img/hero-dentist.webp" width="750" height="1500" alt="A smiling dentist in sage green scrubs holding a mug of tea"></div>
+      <div class="plane plane--plant" data-plane="plant" aria-hidden="true"><img src="img/hero-plant.webp" width="511" height="1000" alt=""></div>
+      <div class="hero-copy" data-plane="copy">
+        <h1 id="hero-title" data-calm="Nervous is normal. Here, you set the&nbsp;pace.">Take a seat. We'll take it&nbsp;slowly.</h1>
+        <p class="lede" data-calm="Tell us you're anxious and we'll plan the whole visit around it, starting with a chat.">A family dental clinic by the sea, for check-ups, kids, and anyone who'd rather not be&nbsp;here.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#book">Book a visit</a>
+          <a class="link" href="#visit">What happens at a first visit</a>
+        </div>
+      </div>
+      <p class="hero-beat" data-plane="beat" aria-hidden="true">Every first visit starts with a chat, not the&nbsp;chair.</p>
+    </div>
+  </section>
+
+  <!-- Act 2, the peak: say you're nervous and the whole site changes with you. -->
+  <section class="nervous" id="nervous" aria-labelledby="nervous-title">
+    <div class="nervous-copy">
+      <h2 id="nervous-title">If the dentist makes you nervous, tell us&nbsp;here.</h2>
+      <p class="muted">Flip the switch. This whole page slows down, and your visit changes&nbsp;too.</p>
+      <button class="calm-switch calm-switch--big" type="button" role="switch" aria-checked="false" data-calm-switch>
+        <span class="calm-track" aria-hidden="true"><i></i></span>
+        <span class="calm-label">I'm nervous about the dentist</span>
+      </button>
+      <ul class="changes" aria-label="What changes for a nervous patient">
+        <li><span class="tick" aria-hidden="true"></span>A longer first appointment, so nothing's&nbsp;rushed.</li>
+        <li><span class="tick" aria-hidden="true"></span>The quietest slot of the day. No busy waiting&nbsp;room.</li>
+        <li><span class="tick" aria-hidden="true"></span>A raised hand stops everything, every&nbsp;time.</li>
+        <li><span class="tick" aria-hidden="true"></span>Each step explained before it&nbsp;happens.</li>
+        <li><span class="tick" aria-hidden="true"></span>Headphones and a blanket, if you'd like&nbsp;them.</li>
+      </ul>
+    </div>
+    <div class="breathe" aria-hidden="true">
+      <div class="breathe-ring" data-breathe><span class="breathe-word" data-breathe-word>Breathe in</span></div>
+      <p class="breathe-note">In for four, out for six. Take as long as you&nbsp;like.</p>
+    </div>
+  </section>
+
+  <!-- Act 3, the first visit, step by step. The steps hold while the photo changes. -->
+  <section class="visit" id="visit" aria-labelledby="visit-title" data-visit>
+    <div class="visit-pin">
+      <div class="visit-copy">
+        <h2 id="visit-title">Your first visit, step by&nbsp;step.</h2>
+        <div class="tide" aria-hidden="true"><i data-tide></i></div>
+        <ol class="steps" data-steps>
+          <li class="is-now">
+            <h3>You arrive</h3>
+            <p data-calm="If the waiting room's too much, wait in the car. We'll text you when the room is&nbsp;ready.">Someone says hello by name. The forms were done online, so there's just water, a bench and a&nbsp;book.</p>
+          </li>
+          <li>
+            <h3>We talk first</h3>
+            <p data-calm="Tell us what's happened before. We write down what helps, so you only say it&nbsp;once.">Ten minutes in a chair by the window, not the dental chair. What's bothering you, and what you'd&nbsp;like.</p>
+          </li>
+          <li>
+            <h3>A look</h3>
+            <p data-calm="Hold a mirror and watch, or wear headphones and don't. Raise a hand and we&nbsp;stop.">A check of your teeth and gums, X-rays only if they're needed, and we tell you what we see as we&nbsp;go.</p>
+          </li>
+          <li>
+            <h3>A plan, on paper</h3>
+            <p data-calm="Nothing on the plan happens until you've said yes to it. Take it home and&nbsp;think.">You leave with a written plan and its prices, and no pressure to book anything&nbsp;today.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="visit-photos" data-photos>
+        <img class="is-now" src="img/reception.webp" width="1344" height="768" loading="lazy" alt="A calm waiting area with an oak bench, linen cushions and a shelf of children's books">
+        <img src="img/chat.webp" width="1344" height="768" loading="lazy" alt="A dentist and a patient talking on two chairs by a window before any treatment">
+        <img src="img/chair.webp" width="1344" height="768" loading="lazy" alt="A patient reclined under a blanket wearing headphones while the dentist explains something at eye level">
+        <img src="img/comfort.webp" width="1344" height="768" loading="lazy" alt="Headphones, a folded wool blanket and a glass of water on a side table by the dental chair">
+      </div>
+    </div>
+  </section>
+
+  <!-- Act 4, treatments: plain words and example prices. -->
+  <section class="treat" id="treatments" aria-labelledby="treat-title">
+    <div class="treat-head">
+      <h2 id="treat-title">What we do, in plain&nbsp;words.</h2>
+      <p class="muted">Tap any treatment to see what it is, how long it takes and what you'll notice. The price is on the line before you&nbsp;ask.</p>
+    </div>
+    <div class="treat-list">
+      <details>
+        <summary><span class="t-name">Check-up</span><span class="t-time">20 min</span><span class="t-price">€60</span></summary>
+        <div class="t-body">
+          <p><b>What it is.</b> A look at your teeth, gums and mouth, and a chat about anything that's bothering&nbsp;you.</p>
+          <p><b>What you'll notice.</b> A small mirror, a light, and us saying what we see as we&nbsp;go.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="t-name">Scale and polish</span><span class="t-time">30 min</span><span class="t-price">€75</span></summary>
+        <div class="t-body">
+          <p><b>What it is.</b> The hygienist removes hardened plaque and polishes off&nbsp;stains.</p>
+          <p><b>What you'll notice.</b> Some scraping and the hum of the polisher. Raise a hand any time for a&nbsp;break.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="t-name">Filling</span><span class="t-time">30 to 45 min</span><span class="t-price">from €110</span></summary>
+        <div class="t-body">
+          <p><b>What it is.</b> Replacing a small area of decay with a tooth-coloured&nbsp;filling.</p>
+          <p><b>What you'll notice.</b> We numb the area first and check it's numb before we start. Your lip may feel heavy for a couple of hours&nbsp;after.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="t-name">Children's check-up</span><span class="t-time">15 min</span><span class="t-price">€35</span></summary>
+        <div class="t-body">
+          <p><b>What it is.</b> A short look, done at their pace. A first visit can be just sitting in the chair and counting&nbsp;teeth.</p>
+          <p><b>What they'll notice.</b> The chair going up and down, which is usually the best&nbsp;part.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="t-name">Something hurts</span><span class="t-time">30 min</span><span class="t-price">€80</span></summary>
+        <div class="t-body">
+          <p><b>What it is.</b> Slots kept free each morning for toothache or a broken tooth. Ring first thing and we'll fit you&nbsp;in.</p>
+          <p><b>What you'll notice.</b> We find out what's wrong and talk you through the options before doing&nbsp;anything.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="t-name">Home whitening</span><span class="t-time">2 visits</span><span class="t-price">from €350</span></summary>
+        <div class="t-body">
+          <p><b>What it is.</b> Trays made to fit your teeth, with a gel you wear at home, after a check-up to see it's&nbsp;suitable.</p>
+          <p><b>What you'll notice.</b> Some people's teeth feel sensitive for a while. We'll tell you what to expect for&nbsp;yours.</p>
+        </div>
+      </details>
+    </div>
+    <p class="fine">Example prices for a concept site.</p>
+  </section>
+
+  <!-- Act 5, families. -->
+  <section class="families" id="families" aria-labelledby="families-title">
+    <figure class="families-photo" data-drift="0.05">
+      <img src="img/kids.webp" width="1344" height="768" loading="lazy" alt="A small girl laughing in the dental chair while the dentist shows her a toothbrush">
+    </figure>
+    <div class="families-copy">
+      <h2 id="families-title">Bring the whole&nbsp;crew.</h2>
+      <p>Kids can sit on your lap for their first look. We book brothers and sisters back to back, so it's one trip, and Saturday mornings are kept for school-age&nbsp;children.</p>
+      <p class="muted">There are picture books in the waiting room and a sticker at the end, whether they opened wide or&nbsp;not.</p>
+    </div>
+  </section>
+
+  <!-- Act 6, book. -->
+  <section class="book" id="book" aria-labelledby="book-title">
+    <div class="book-copy">
+      <h2 id="book-title" data-calm="Book a quiet first&nbsp;visit.">Book a&nbsp;visit.</h2>
+      <p data-calm="We'll ring you before the day to talk it through, and book the quietest slot we&nbsp;have.">Tell us who it's for and roughly when suits. We'll reply within a working day with a&nbsp;time.</p>
+      <dl class="hours" aria-label="Example opening hours">
+        <div><dt>Mon to Thu</dt><dd>8:30 to 18:00</dd></div>
+        <div><dt>Friday</dt><dd>8:30 to 14:00</dd></div>
+        <div><dt>Saturday</dt><dd>9:00 to 13:00</dd></div>
+      </dl>
+      <p class="contact">hello@example.com<br>+353 00 000 0000<br><span class="fine">Example hours and placeholder details for this concept site.</span></p>
+    </div>
+    <form class="form" data-concept-form novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="f-who">Who's it for?</label>
+          <select id="f-who" name="who" required>
+            <option value="">Choose</option>
+            <option>Me</option>
+            <option>My child</option>
+            <option>A few of us</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-what">What for?</label>
+          <select id="f-what" name="what" required>
+            <option value="">Choose</option>
+            <option>Check-up</option>
+            <option>Scale and polish</option>
+            <option>Something hurts</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-when">When suits?</label>
+        <select id="f-when" name="when" required data-calm-when>
+          <option value="">Choose</option>
+          <option>Mornings</option>
+          <option>Afternoons</option>
+          <option>Saturday</option>
+          <option>The quietest time of day</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      </div>
+      <label class="check">
+        <input type="checkbox" name="nervous" data-calm-check>
+        <span>I'm nervous. Please book a longer, quieter first visit.</span>
+      </label>
+      <button class="btn btn--wide" type="submit">Send booking request</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="wordmark">Tidewell</span>
+  <p class="fine">2 Larkspur Terrace, a made-up seaside town in Ireland (made-up address). Every photo on this page was generated for this concept.</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
