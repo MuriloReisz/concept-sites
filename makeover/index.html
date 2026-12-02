@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloverhay Garden Centre · Website makeover · Concept site</title>
+<meta name="description" content="Website makeover concept: the old and new website of Cloverhay Garden Centre, a made-up garden centre in County Cork. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16201A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3D2B'/%3E%3Cpath d='M32 50V30M32 30c0-9 6-14 14-14 0 9-6 14-14 14zM32 36c0-7-5-11-11-11 0 7 5 11 11 11z' fill='%23F6F2E7' stroke='%23F6F2E7' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="preload" as="image" href="img/hero-house.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-tree.webp">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GardenStore","name":"Cloverhay Garden Centre (concept)","description":"Concept site for a made-up garden centre, shown as a website makeover. Not a real business."}
+</script>
+</head>
+<body>
+<a class="skip" href="#changes">Skip to what changed</a>
+
+<!-- The makeover bar: portfolio chrome, not part of the shop's site. Three states for the whole page. -->
+<div class="mbar" data-mbar>
+  <p class="mbar-what"><b>Website makeover</b><span> · concept</span></p>
+  <div class="mbar-seg" role="radiogroup" aria-label="Which version to show">
+    <button type="button" role="radio" aria-checked="false" data-view="before">Before</button>
+    <button type="button" role="radio" aria-checked="false" data-view="compare">Compare</button>
+    <button type="button" role="radio" aria-checked="true" data-view="after">After</button>
+  </div>
+  <a class="mbar-link" href="#changes">What changed</a>
+</div>
+
+<!-- The old site, laid over the page in Before and Compare. Scrolled to match the part of the new page you're on. -->
+<div class="xray" data-xray hidden>
+  <div class="xray-clip" data-xray-clip>
+    <iframe data-xray-frame src="before.html?embed=1" title="The old website, before the makeover" tabindex="-1"></iframe>
+    <span class="xray-tag xray-tag--before">Before</span>
+  </div>
+  <span class="xray-tag xray-tag--after" data-after-tag>After</span>
+  <div class="handle" data-handle role="slider" tabindex="0" aria-label="Move the line between the old and new website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Half and half">
+    <span class="handle-knob" aria-hidden="true"><i></i><i></i></span>
+  </div>
+</div>
+
+<header class="shop" data-m="top">
+  <a class="logo" href="#top" aria-label="Cloverhay Garden Centre, home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34V19M20 19c0-6 4-9 9-9 0 6-4 9-9 9zM20 23c0-5-3-7-7-7 0 5 3 7 7 7z"/></svg>
+    <span>Cloverhay<small>Garden Centre</small></span>
+  </a>
+  <p class="today" data-x="hours"><span class="today-dot" aria-hidden="true"></span><span data-today>Open 7 days</span></p>
+  <nav class="shop-nav" aria-label="Main">
+    <a href="#week">This week</a>
+    <a href="#find">What we sell</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn--call" href="tel:+35300000000" data-x="call">Call the shop</a>
+</header>
+
+<main id="top">
+  <!-- Hero. Planes back to front: the glasshouse, light from the roof, the copy, the olive tree, a fern at the lens. -->
+  <section class="hero" aria-labelledby="hero-title" data-m="hero" data-hero>
+    <div class="plane plane--house" data-plane="house"><img src="img/hero-house.webp" width="1920" height="1097" alt="Inside the old glasshouse: benches of herbs and flowering plants either side of a gravel path, light through the glass roof" data-x="photos"></div>
+    <div class="plane plane--rays" data-plane="rays" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <h1 id="hero-title" data-x="headline">Plants that'll do well in your garden, and someone to tell you&nbsp;which.</h1>
+      <p>A family garden centre on the Furze Road, County Cork. Trees, shrubs, pots and veg plants, and advice that's&nbsp;free.</p>
+      <div class="hero-actions" data-x="cta">
+        <a class="btn" href="tel:+35300000000">Call the shop</a>
+        <a class="link" href="#visit">Hours and directions</a>
+      </div>
+    </div>
+    <div class="plane plane--tree" data-plane="tree" aria-hidden="true"><img src="img/hero-tree.webp" width="636" height="1200" alt=""></div>
+    <div class="plane plane--fern" data-plane="fern" aria-hidden="true"><img src="img/hero-fern.webp" width="533" height="460" alt=""></div>
+  </section>
+
+  <!-- This week. -->
+  <section class="week" id="week" aria-labelledby="week-title" data-m="news">
+    <figure class="week-photo"><img src="img/xmas.webp" width="1344" height="768" loading="lazy" alt="Rows of Nordmann fir Christmas trees in pots in the yard beside the glasshouses, one already netted"></figure>
+    <div class="week-copy" data-x="news">
+      <p class="tag">This week</p>
+      <h2 id="week-title">The Christmas trees are&nbsp;in.</h2>
+      <p>Nordmann firs, potted or cut, from table-top to ceiling-scraper. Pick yours, we'll net it and carry it to the car. Holly wreaths and winter pots are on the bench by the&nbsp;door.</p>
+      <p class="price-line"><b>Trees from €45</b> <span class="fine">Example price for a concept site.</span></p>
+    </div>
+  </section>
+
+  <!-- What we sell. -->
+  <section class="find" id="find" aria-labelledby="find-title" data-m="sell">
+    <h2 id="find-title">What you'll&nbsp;find.</h2>
+    <ul class="find-list">
+      <li><img src="img/xmas-sm.webp" width="640" height="440" loading="lazy" alt="Christmas trees in rows"><h3>Christmas trees</h3><p>Cut and potted, until Christmas Eve.</p></li>
+      <li><img src="img/veg.webp" width="640" height="440" loading="lazy" alt="Trays of young lettuce, kale and herb plants"><h3>Veg and herbs</h3><p>Young plants, ready to go in, all year.</p></li>
+      <li><img src="img/pots.webp" width="640" height="440" loading="lazy" alt="Stacks of terracotta and glazed pots planted with heathers and cyclamen"><h3>Pots and planters</h3><p>Terracotta, glazed and frost-proof.</p></li>
+      <li><img src="img/house-sm.webp" width="640" height="440" loading="lazy" alt="Benches of potted plants inside the glasshouse"><h3>Trees and shrubs</h3><p>Chosen for Cork weather, wind and&nbsp;all.</p></li>
+    </ul>
+  </section>
+
+  <!-- Advice. -->
+  <section class="advice" aria-labelledby="advice-title" data-m="advice">
+    <div class="advice-copy">
+      <h2 id="advice-title">Ask before you buy. It's&nbsp;free.</h2>
+      <p>Bring a photo of the spot you're filling and tell us how much sun it gets. We'll walk you round and show you what'll be happy there, and what won't. No need to book, just ask whoever's in the green&nbsp;fleece.</p>
+    </div>
+    <figure class="advice-photo"><img src="img/advice.webp" width="1344" height="768" loading="lazy" alt="An older man in a green fleece and apron helping a young woman choose a potted shrub"></figure>
+  </section>
+
+  <!-- Visit: hours, address, parking. -->
+  <section class="visit" id="visit" aria-labelledby="visit-title" data-m="visit">
+    <div class="visit-copy" data-x="visit">
+      <h2 id="visit-title">Come and&nbsp;see.</h2>
+      <p class="addr">Furze Road, County Cork<br><span class="fine">A made-up address for this concept.</span></p>
+      <p>Free parking for forty cars at the door. Trolleys and a hand to the car for anything heavy. The café does soup and scones until&nbsp;four.</p>
+      <div class="visit-actions">
+        <a class="btn" href="tel:+35300000000">Call the shop</a>
+      </div>
+      <p class="fine">+353 00 000 0000 and hello@example.com are placeholders.</p>
+    </div>
+    <div class="hours-card">
+      <h3>Opening hours</h3>
+      <dl class="hours" data-hours>
+        <div data-day="1"><dt>Monday</dt><dd>9:00 to 17:30</dd></div>
+        <div data-day="2"><dt>Tuesday</dt><dd>9:00 to 17:30</dd></div>
+        <div data-day="3"><dt>Wednesday</dt><dd>9:00 to 17:30</dd></div>
+        <div data-day="4"><dt>Thursday</dt><dd>9:00 to 17:30</dd></div>
+        <div data-day="5"><dt>Friday</dt><dd>9:00 to 17:30</dd></div>
+        <div data-day="6"><dt>Saturday</dt><dd>9:00 to 17:30</dd></div>
+        <div data-day="0"><dt>Sunday</dt><dd>12:00 to 17:00</dd></div>
+      </dl>
+      <p class="fine">Example hours for a concept site.</p>
+    </div>
+  </section>
+
+  <!-- What changed, and why. Portfolio notes, in a shop owner's words. -->
+  <section class="changes" id="changes" aria-labelledby="changes-title" data-m="footer">
+    <div class="changes-head">
+      <h2 id="changes-title">What changed, and&nbsp;why.</h2>
+      <p>The old site is a 2012 template, recreated for this concept. Here's what the makeover changes, in plain words. Tap "Show me" to see both versions at the same&nbsp;spot.</p>
+    </div>
+    <ol class="change-list">
+      <li><h3>Your phone number is a button.</h3><p><b>Before:</b> small grey text in the top corner that you couldn't tap. <b>Now:</b> "Call the shop" is the first button, and on a phone it stays at the bottom of the screen. <b>Why:</b> most people looking up a garden centre on their phone want to ring you or find&nbsp;you.</p><button type="button" class="show" data-show="call">Show me</button></li>
+      <li><h3>Opening hours at the top, and whether you're open right now.</h3><p><b>Before:</b> in the side column, under news from 2012. <b>Now:</b> beside the logo, worked out from today's date, and the full week further&nbsp;down.</p><button type="button" class="show" data-show="hours">Show me</button></li>
+      <li><h3>One main button, not nine menu items.</h3><p><b>Before:</b> nine menu links, two "click here"s and three "Read more"s, all shouting at once. <b>Now:</b> one green button for the thing most people want, and three quiet&nbsp;links.</p><button type="button" class="show" data-show="cta">Show me</button></li>
+      <li><h3>The first screen says what you sell.</h3><p><b>Before:</b> "Welcome to our website!" <b>Now:</b> what you are, where you are and what you'll help with, in one&nbsp;sentence.</p><button type="button" class="show" data-show="headline">Show me</button></li>
+      <li><h3>It fits a phone.</h3><p><b>Before:</b> the whole page shrank to fit, so you had to pinch and zoom to read anything. <b>Now:</b> the layout is made for the phone first. Switch to Compare on your phone to see the&nbsp;difference.</p><button type="button" class="show" data-show="photos">Show me</button></li>
+      <li><h3>The news is this week's.</h3><p><b>Before:</b> "Christmas Opening Hours 2012" was still the top story. <b>Now:</b> one short "This week" section that takes two minutes to&nbsp;update.</p><button type="button" class="show" data-show="news">Show me</button></li>
+      <li><h3>Big, sharp photos of the place.</h3><p><b>Before:</b> a slideshow of stretched, blurry photos you had to wait for. <b>Now:</b> one big picture that says "garden centre" straight&nbsp;away.</p><button type="button" class="show" data-show="photos">Show me</button></li>
+      <li><h3>Directions and parking in plain words.</h3><p><b>Before:</b> the address on one line in the footer. <b>Now:</b> where you are, parking, help to the car and the café, with a call button&nbsp;beside&nbsp;it.</p><button type="button" class="show" data-show="visit">Show me</button></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="foot-mark">Cloverhay Garden Centre</span>
+  <p class="fine">Furze Road, County Cork (a made-up address). Every photo on this page and on the old site was generated for this concept. <a href="before.html">Open the old site on its own</a>.</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<!-- The shop's bottom bar on phones. -->
+<nav class="dock" aria-label="Quick actions">
+  <a class="dock-call" href="tel:+35300000000">Call the shop</a>
+  <a href="#visit">Directions</a>
+  <a href="#visit" data-dock-hours>Hours</a>
+</nav>
+
+<script src="main.js" defer></script>
+</body>
+</html>

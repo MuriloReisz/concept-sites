@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coirnín · Hair salon, Cork · Concept site</title>
+<meta name="description" content="Concept website for Coirnín, a made-up independent hair salon in Cork. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F3ECE2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%237A2232'/%3E%3Cpath d='M40 20c-4-4-12-4-16 2s-2 16 6 18 10-4 8-8-8-4-9 0' fill='none' stroke='%23F3ECE2' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..600&family=Jost:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="img/hero-room.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-model.webp">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Coirnín (concept)","description":"Concept site for a made-up independent hair salon in Cork. Not a real business."}
+</script>
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+
+<!-- The running folio: names the spread you're on, and carries the one action. -->
+<div class="folio" data-folio-bar>
+  <a class="folio-mark" href="#top">Coirnín</a>
+  <p class="folio-now"><span data-folio-page>The cover</span></p>
+  <a class="folio-book" href="#book">Book a chair</a>
+</div>
+
+<main id="top">
+  <!-- The cover. Planes back to front: the salon room, the masthead, the model, the cover lines, scissors at the lens, window light.
+       On scroll the cover turns on its spine and the inside page is underneath. -->
+  <section class="cover-act" aria-labelledby="cover-title" data-cover data-folio="The cover">
+    <div class="cover-pin">
+      <div class="cover" data-cover-page>
+        <div class="plane plane--room" data-plane="room"><img src="img/hero-room.webp" width="1920" height="1097" alt=""></div>
+        <div class="plane plane--light" data-plane="light" aria-hidden="true"></div>
+        <h1 id="cover-title" class="masthead plane" data-plane="mast">Coirnín<span class="vh">, an independent hair salon in Cork</span></h1>
+        <div class="plane plane--model" data-plane="model"><img src="img/hero-model.webp" width="830" height="1500" alt="A woman with glossy shoulder-length copper hair, freshly cut in soft layers"></div>
+        <nav class="lines lines--left plane" data-plane="linesL" aria-label="Cover lines">
+          <a href="#ladder"><b>The colour ladder</b> How many visits to go blonde, said&nbsp;straight</a>
+          <a href="#cut"><b>Curls, cut dry</b> One curl at a time, so you see the&nbsp;shape</a>
+          <a href="#prices"><b>What it costs</b> Every price, before you sit&nbsp;down</a>
+        </nav>
+        <div class="lines lines--right plane" data-plane="linesR">
+          <p class="cover-line">Good hair. <br>No hard&nbsp;sell.</p>
+          <a class="btn" href="#book">Book a chair</a>
+        </div>
+        <div class="plane plane--scissors" data-plane="scissors" aria-hidden="true"><img src="img/hero-scissors.webp" width="264" height="640" alt=""></div>
+        <div class="cover-shade" data-plane="shade" aria-hidden="true"></div>
+      </div>
+      <div class="inside" id="inside" data-inside data-folio="Inside">
+        <figure class="inside-photo"><img src="img/hero-room.webp" width="1920" height="1097" alt="The salon upstairs: tall sash windows, oxblood walls, cognac leather chairs facing round brass mirrors"></figure>
+        <div class="inside-copy">
+          <p class="kicker">Inside</p>
+          <h2>Upstairs on a lane in Cork. Four chairs, no&nbsp;rush.</h2>
+          <p>Up one flight of stairs from the street, with the windows open on good days. We book one person per chair at a time, so nobody's waiting behind&nbsp;you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spread: the first fifteen minutes. -->
+  <section class="spread spread--chat" id="chat" aria-labelledby="chat-title" data-folio="The first fifteen minutes">
+    <div class="chat-copy">
+      <h2 id="chat-title">The first fifteen minutes are a chat, and they're&nbsp;free.</h2>
+      <p class="dropcap">Before anyone picks up scissors, we sit down with you and your hair as it is today. How you wear it on a normal Tuesday. How long you give it in the morning. What went wrong last time. Photos help, and so does saying "I don't know".</p>
+      <p>If what you want won't suit your hair, we'll tell you, and say what would. If you'd like to go away and think, that's fine too. The chat costs&nbsp;nothing.</p>
+    </div>
+    <ul class="factbox" aria-label="Good to know">
+      <li><b>15 min</b> Free chat, any day we're open</li>
+      <li><b>1</b> Person per chair at a time</li>
+      <li><b>Thu</b> Open late, until 8</li>
+    </ul>
+  </section>
+
+  <!-- Spread: the cut, on a dark ground. -->
+  <section class="spread spread--cut" id="cut" aria-labelledby="cut-title" data-folio="The cut">
+    <figure class="cut-main"><img src="img/cut.webp" width="1344" height="768" loading="lazy" alt="A hairdresser's hands cutting damp dark hair with scissors and a fine comb"></figure>
+    <div class="cut-copy">
+      <h2 id="cut-title">Cut for the hair you have, not the hair in the&nbsp;photo.</h2>
+      <dl class="cut-list">
+        <div><dt>Straight and fine</dt><dd>Cut wet, with weight kept where it holds a shape, so it still looks cut on day&nbsp;four.</dd></div>
+        <div><dt>Wavy</dt><dd>We find which way it wants to fall first, then cut with it, not against&nbsp;it.</dd></div>
+        <div><dt>Curls and coils</dt><dd>Cut dry, one curl at a time, so you see the shape while it's happening. Come with it&nbsp;loose.</dd></div>
+      </dl>
+    </div>
+    <figure class="cut-side"><img src="img/curls.webp" width="1344" height="768" loading="lazy" alt="A smiling woman with natural tight curls while her stylist shapes a curl with her fingers"></figure>
+  </section>
+
+  <!-- The peak: the colour ladder. -->
+  <section class="ladder-act" id="ladder" aria-labelledby="ladder-title" data-folio="The colour ladder" data-ladder-act>
+    <div class="ladder-head">
+      <h2 id="ladder-title">The colour ladder.</h2>
+      <p class="lede">Tap where your colour is now, then where you'd like it. We'll show you the honest route, in&nbsp;visits.</p>
+    </div>
+    <div class="ladder-modes" role="group" aria-label="Which one are you setting?">
+      <button type="button" class="mode is-on" data-mode="now" aria-pressed="true"><span class="mode-k">Now</span> <span data-mode-val="now">Level 4</span></button>
+      <span class="mode-arrow" aria-hidden="true"></span>
+      <button type="button" class="mode" data-mode="want" aria-pressed="false"><span class="mode-k">Want</span> <span data-mode-val="want">Level 8</span></button>
+    </div>
+    <div class="rail-wrap">
+      <svg class="route" data-route viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="route-labels" data-route-labels aria-hidden="true"></div>
+      <div class="rail" data-rail>
+        <!-- Ten swatches, built from one generated lock in main.js. -->
+      </div>
+    </div>
+    <div class="plan" data-plan aria-live="polite">
+      <p class="plan-big"><span data-plan-count>2</span> <span data-plan-unit>visits</span></p>
+      <div class="plan-body">
+        <p class="plan-when" data-plan-when></p>
+        <ol class="plan-steps" data-plan-steps></ol>
+        <p class="plan-note" data-plan-note></p>
+        <p class="plan-price"><span data-plan-price></span> <span class="fine">Example prices for a concept site.</span></p>
+        <a class="btn" href="#book" data-plan-book>Book a consultation with this plan</a>
+      </div>
+    </div>
+    <p class="fine ladder-fine">Every head of hair is different, and a ladder can't see old box dye. Your first colour visit starts with a strand test, and we'll change the plan if your hair asks us&nbsp;to.</p>
+  </section>
+
+  <!-- Spread: the price list. -->
+  <section class="spread spread--prices" id="prices" aria-labelledby="prices-title" data-folio="What it costs">
+    <div class="prices-head">
+      <h2 id="prices-title">What it&nbsp;costs.</h2>
+      <p>Prices are for the time it takes, not the length of your hair. We'll say the price out loud before we&nbsp;start.</p>
+      <figure class="prices-photo"><img src="img/colour.webp" width="964" height="768" loading="lazy" alt="A colourist painting balayage onto long brown hair with a wide brush"></figure>
+    </div>
+    <div class="price-cols">
+      <div>
+        <h3>Cuts</h3>
+        <dl class="pricelist">
+          <div><dt>Cut and finish</dt><dd>€55</dd></div>
+          <div><dt>Short cut</dt><dd>€35</dd></div>
+          <div><dt>Curl cut, dry</dt><dd>€70</dd></div>
+          <div><dt>Under 12s</dt><dd>€20</dd></div>
+          <div><dt>Fringe tidy between cuts</dt><dd>Free</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>Colour</h3>
+        <dl class="pricelist">
+          <div><dt>Roots</dt><dd>€65</dd></div>
+          <div><dt>All-over colour</dt><dd>€80</dd></div>
+          <div><dt>Gloss or toner</dt><dd>€40</dd></div>
+          <div><dt>Balayage</dt><dd>from €140</dd></div>
+          <div><dt>One lightening visit</dt><dd>from €120</dd></div>
+        </dl>
+      </div>
+      <p class="fine">Example prices for a concept site.</p>
+    </div>
+  </section>
+
+  <!-- The back page: an appointment card. -->
+  <section class="back" id="book" aria-labelledby="book-title" data-folio="Book a chair">
+    <div class="back-copy">
+      <h2 id="book-title">Book a&nbsp;chair.</h2>
+      <p>Fill in the card and we'll reply within a working day with a time. Not sure what you want? Book the free fifteen minutes and&nbsp;decide.</p>
+      <dl class="hours" aria-label="Example opening hours">
+        <div><dt>Tue, Wed, Fri</dt><dd>9:30 to 18:00</dd></div>
+        <div><dt>Thursday</dt><dd>9:30 to 20:00</dd></div>
+        <div><dt>Saturday</dt><dd>9:00 to 17:00</dd></div>
+      </dl>
+      <p class="contact">hello@example.com<br>+353 00 000 0000<br><span class="fine">Example hours and placeholder details for this concept site.</span></p>
+    </div>
+    <form class="card" data-concept-form novalidate>
+      <p class="card-head"><span>Coirnín</span><span>Appointment</span></p>
+      <div class="field">
+        <label for="f-name">Name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="f-what">For</label>
+          <select id="f-what" name="what" required data-card-what>
+            <option value="">Choose</option>
+            <option>The free fifteen minutes</option>
+            <option>A cut</option>
+            <option>A curl cut</option>
+            <option>Colour consultation</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-day">Day</label>
+          <select id="f-day" name="day" required>
+            <option value="">Choose</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday (late)</option>
+            <option>Friday</option>
+            <option>Saturday</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-notes">Notes</label>
+        <textarea id="f-notes" name="notes" rows="3" data-card-notes placeholder="Anything we should know"></textarea>
+      </div>
+      <button class="btn btn--wide" type="submit">Send the card</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="foot-mark">Coirnín</span>
+  <p class="fine">Upstairs at 3 Fennel Lane, Cork city (a made-up address). Coirnín is Irish for a ringlet. Every photo on this page was generated for this concept.</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

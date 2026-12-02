@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rainwick · Wine bar and kitchen, Galway · Concept site</title>
+<meta name="description" content="Concept website for Rainwick, a made-up neighbourhood wine bar and kitchen in Galway. Built by Murilo Reis as a portfolio piece. Not a real business.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14110F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316291F'/%3E%3Cpath d='M32 14c5 7 7 11 7 15a7 7 0 0 1-14 0c0-4 2-8 7-15z' fill='%23E0A94F'/%3E%3Crect x='27' y='38' width='10' height='14' fill='%23F2E8D8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="img/hero-room.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-sill.webp">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Rainwick (concept)","servesCuisine":"Irish small plates","description":"Concept site for a made-up neighbourhood wine bar and kitchen. Not a real business."}
+</script>
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+
+<!-- The door sign: open or closed from the visitor's own clock, and the way to book. -->
+<a class="sign" href="#book" data-sign>
+  <span class="sign-dot" aria-hidden="true"></span>
+  <span class="sign-state" data-sign-state>Open Wed to Sun from 17:00</span>
+  <span class="sign-book">Book a seat</span>
+</a>
+
+<main id="top">
+  <!-- Outside, looking in. Planes back to front: the room, the candle on the sill, the glass with the name on it, rain, the window frame. -->
+  <section class="hero" aria-labelledby="hero-title" data-hero>
+    <div class="hero-pin">
+      <div class="plane plane--room" data-plane="room"><img src="img/hero-room.webp" width="1920" height="1377" alt="Inside the wine bar at night: candlelit oak tables, a zinc counter and the glow of the open kitchen at the back"><img class="room-blur" data-room-blur src="img/hero-room.webp" width="1920" height="1377" alt=""></div>
+      <div class="plane plane--glow" data-plane="glow" aria-hidden="true"></div>
+      <div class="plane plane--sill" data-plane="sill" aria-hidden="true"><img src="img/hero-sill.webp" width="560" height="591" alt=""></div>
+      <div class="plane plane--glass" data-plane="glass">
+        <h1 id="hero-title" class="gilt"><span class="gilt-name">Rainwick</span><span class="gilt-sub">Wine bar &amp; kitchen</span></h1>
+      </div>
+      <canvas class="plane plane--rain" data-rain aria-hidden="true"></canvas>
+      <div class="plane plane--frame" data-plane="frame" aria-hidden="true"><i class="mullion"></i><i class="transom"></i></div>
+      <div class="hero-copy" data-plane="copy">
+        <p>A small wine bar on a side street in Galway. Twenty-two seats, a short list of plates that changes every week, and a candle in every&nbsp;window.</p>
+        <a class="btn" href="#seats">Pick your seat</a>
+      </div>
+      <p class="hero-beat" data-plane="beat" aria-hidden="true">Come in out of the&nbsp;rain.</p>
+    </div>
+  </section>
+
+  <!-- This week's plates, labelled like a list by the pass. -->
+  <section class="plates" id="plates" aria-labelledby="plates-title">
+    <div class="plates-head">
+      <h2 id="plates-title">This week's&nbsp;plates.</h2>
+      <p>Written by the kitchen on Tuesday, <span data-week>for this week</span>. It changes when the fish does. Four plates between two is about&nbsp;right.</p>
+    </div>
+    <ol class="plate-list">
+      <li class="plate">
+        <img src="img/crab.webp" width="640" height="640" loading="lazy" alt="Crab on toasted sourdough with lemon and herbs">
+        <h3>Crab on toast</h3>
+        <dl><div><dt>With</dt><dd>Brown butter, lemon, a lot of dill</dd></div><div><dt>Glass</dt><dd>Something cold and white</dd></div></dl>
+        <p class="price">€14</p>
+      </li>
+      <li class="plate">
+        <img src="img/hake.webp" width="640" height="640" loading="lazy" alt="Pan-roasted hake with brown butter, capers and samphire">
+        <h3>Hake, capers, samphire</h3>
+        <dl><div><dt>With</dt><dd>Brown butter and the crispy skin left on</dd></div><div><dt>Glass</dt><dd>A light red, slightly chilled</dd></div></dl>
+        <p class="price">€19</p>
+      </li>
+      <li class="plate">
+        <img src="img/shin.webp" width="640" height="640" loading="lazy" alt="Slow-braised beef shin with buttery mash and a glossy sauce">
+        <h3>Beef shin, mash</h3>
+        <dl><div><dt>With</dt><dd>Braised all afternoon, a lot of butter in the mash</dd></div><div><dt>Glass</dt><dd>Something big and red</dd></div></dl>
+        <p class="price">€21</p>
+      </li>
+      <li class="plate">
+        <img src="img/pot.webp" width="640" height="640" loading="lazy" alt="A small dark chocolate pot with cream and a shortbread biscuit">
+        <h3>Chocolate pot</h3>
+        <dl><div><dt>With</dt><dd>Cream and one shortbread, still warm</dd></div><div><dt>Glass</dt><dd>A small sweet one</dd></div></dl>
+        <p class="price">€8</p>
+      </li>
+    </ol>
+    <p class="fine">Example dishes and example prices for a concept site.</p>
+  </section>
+
+  <!-- The peak: pick your seat, see your evening from it. -->
+  <section class="seats" id="seats" aria-labelledby="seats-title" data-seats>
+    <div class="seats-head">
+      <h2 id="seats-title">Pick your&nbsp;seat.</h2>
+      <p>It's one room, and every seat gives you a different night. Tap a table to see the view from&nbsp;it.</p>
+    </div>
+    <div class="seats-grid">
+      <div class="plan" role="group" aria-label="Floor plan of the room">
+        <svg class="plan-room" viewBox="0 0 400 300" aria-hidden="true">
+          <rect x="6" y="6" width="388" height="288" rx="2" class="wall"/>
+          <path d="M60 294 H250" class="glass"/>
+          <path d="M300 294 h40" class="door-gap"/>
+          <path d="M300 294 a40 40 0 0 1 40 -40" class="door"/>
+          <path d="M294 6 V150 H394 V6 Z" class="kitchen"/>
+          <rect x="281" y="40" width="9" height="200" class="counter"/>
+          <path d="M6 40 h8 v180 h-8" class="wine"/>
+          <circle cx="200" cy="200" r="13" class="tbl"/><circle cx="150" cy="160" r="13" class="tbl"/><circle cx="205" cy="125" r="11" class="tbl"/>
+          <text x="338" y="80" class="lbl">Kitchen</text>
+          <text x="155" y="286" class="lbl">Front window</text>
+          <text x="355" y="280" class="lbl">Door</text>
+        </svg>
+        <button type="button" class="seat seat--window" data-seat="window" aria-pressed="true"><span class="t t--round"></span><span class="seat-name">Window for two</span></button>
+        <button type="button" class="seat seat--counter" data-seat="counter" aria-pressed="false"><span class="t t--stools"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="seat-name">The counter</span></button>
+        <button type="button" class="seat seat--banquette" data-seat="banquette" aria-pressed="false"><span class="t t--corner"></span><span class="seat-name">Green corner</span></button>
+        <button type="button" class="seat seat--long" data-seat="long" aria-pressed="false"><span class="t t--long"></span><span class="seat-name">Long table</span></button>
+      </div>
+      <div class="view">
+        <figure class="view-photo" data-view-photo>
+          <img class="is-now" data-for="window" src="img/seat-window.webp" width="1024" height="768" alt="The view from the window table: two glasses of red and a candle, rain on the glass and a lamplit street outside">
+          <img data-for="counter" src="img/seat-counter.webp" width="1024" height="768" loading="lazy" alt="The view from the counter: straight into the small open kitchen, a chef plating under warm lamps">
+          <img data-for="banquette" src="img/seat-banquette.webp" width="1024" height="768" loading="lazy" alt="The view from the green velvet corner banquette, small plates on a round table beside the wine wall">
+          <img data-for="long" src="img/seat-long.webp" width="1024" height="768" loading="lazy" alt="The view down the long oak table at the back, set for eight with candles and bread">
+        </figure>
+        <div class="view-info" data-view-info aria-live="polite">
+          <h3 data-v="name">Window for two</h3>
+          <dl>
+            <div><dt>Good for</dt><dd data-v="good">A first date, watching the street, rain on the glass.</dd></div>
+            <div><dt>Not great for</dt><dd data-v="not">A long serious chat. The door opens beside you every so often.</dd></div>
+            <div><dt>Seats</dt><dd data-v="seats">2</dd></div>
+          </dl>
+          <a class="btn" href="#book" data-seat-book>Book this seat</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How a night goes. -->
+  <section class="night" aria-labelledby="night-title" data-night>
+    <h2 id="night-title">How a night&nbsp;goes.</h2>
+    <ol class="clock">
+      <li><time>17:00</time><p><b>Doors open.</b> The counter fills first. Early plates until half six: two plates and a glass for&nbsp;€28.</p></li>
+      <li><time>19:00</time><p><b>The busy bit.</b> Every seat's taken, the kitchen's loud, the windows steam&nbsp;up.</p></li>
+      <li><time>21:30</time><p><b>Kitchen closes.</b> Last plates go out. Cheese is there until the&nbsp;end.</p></li>
+      <li><time>23:00</time><p><b>Last glass.</b> We put the candles out and send you home&nbsp;dry, mostly.</p></li>
+    </ol>
+    <p class="fine">Example hours, Wednesday to Sunday, and an example price.</p>
+  </section>
+
+  <!-- The close: a booking slip under a candle. -->
+  <section class="book" id="book" aria-labelledby="book-title">
+    <div class="book-copy">
+      <img class="book-candle" src="img/hero-sill.webp" width="560" height="591" loading="lazy" alt="">
+      <h2 id="book-title">Book a&nbsp;seat.</h2>
+      <p>We hold your table for fifteen minutes. The counter is never booked, so there's always somewhere to&nbsp;perch.</p>
+      <p class="contact">hello@example.com<br>+353 00 000 0000<br><span class="fine">Placeholder details for this concept site.</span></p>
+    </div>
+    <form class="slip" data-concept-form novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="f-date">Night</label>
+          <select id="f-date" name="date" required data-nights><option value="">Choose a night</option></select>
+        </div>
+        <div class="field">
+          <label for="f-time">Time</label>
+          <select id="f-time" name="time" required>
+            <option value="">Choose</option>
+            <option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option>
+            <option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
+          </select>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="f-people">How many</label>
+          <select id="f-people" name="people" required data-people>
+            <option value="">Choose</option>
+            <option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-seat">Where</label>
+          <select id="f-seat" name="seat" data-seat-select>
+            <option value="">Anywhere</option>
+            <option value="window">Window for two</option>
+            <option value="banquette">Green corner</option>
+            <option value="long">Long table</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-name">Name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      </div>
+      <button class="btn btn--wide" type="submit">Hold my seat</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="foot-mark">Rainwick</span>
+  <p class="fine">14 Lamplighter Lane, Galway (a made-up address). Every photo on this page was generated for this concept, and the rain is drawn by the page.</p>
+  <p class="concept">Concept site by Murilo Reis, not a real business.</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>

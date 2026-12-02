@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Cloverhay Garden Centre - Home - Concept site (before)</title>
+<meta name="description" content="Recreated 2012-style website for Cloverhay Garden Centre, a made-up business. The 'before' half of a website makeover concept by Murilo Reis. Not a real business.">
+<meta name="robots" content="noindex">
+<!-- No viewport tag, on purpose: sites built from 2012 templates usually lack one, so phones shrink the whole page to fit. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23367a1f'/%3E%3Ctext x='3' y='13' font-size='12' font-family='Verdana' fill='white'%3EC%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GardenStore","name":"Cloverhay Garden Centre (concept)","description":"Recreated old website for a made-up garden centre, part of a makeover concept. Not a real business."}
+</script>
+<style type="text/css">
+/* A recreation of a typical 2012 small-business template. Fixed 960px width, floats, glossy gradients. */
+body { margin: 0; padding: 0; background: #dfe6d5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Cpath d='M0 6L6 0' stroke='%23d2dbc6' stroke-width='1'/%3E%3C/svg%3E"); font-family: Verdana, Geneva, sans-serif; font-size: 12px; color: #444; line-height: 1.5; }
+a { color: #1a5fa8; }
+a:hover { color: #c00; }
+.concept-strip { background: #222; color: #ddd; font: 13px/1.4 Arial, sans-serif; text-align: center; padding: 8px 10px; }
+.concept-strip a { color: #fff; }
+#wrapper { width: 960px; margin: 14px auto 20px; background: #fff; box-shadow: 0 0 8px #aab49f; }
+#header { height: 130px; background: #3f8a26; background: linear-gradient(#5aa63a, #2f6e1a); position: relative; border-bottom: 3px solid #f2c200; }
+#logo { position: absolute; left: 24px; top: 30px; color: #fff; font: bold 36px "Trebuchet MS", Arial, sans-serif; text-shadow: 2px 2px 3px #1d4a0e; letter-spacing: -1px; }
+#logo span { display: block; font: italic 15px Georgia, serif; letter-spacing: 0; color: #f6e8a0; margin-top: 4px; text-shadow: 1px 1px 1px #1d4a0e; }
+.topcontact { position: absolute; right: 18px; top: 12px; color: #d9ebcf; font-size: 10px; }
+.topcontact a { color: #d9ebcf; }
+#nav { margin: 0; padding: 0; list-style: none; height: 36px; background: linear-gradient(#f7f7f7, #d6d6d6); border-bottom: 1px solid #b5b5b5; }
+#nav li { float: left; border-right: 1px solid #bdbdbd; }
+#nav a { display: block; padding: 0 13px; line-height: 36px; color: #3a3a3a; font: bold 11px Arial, sans-serif; text-decoration: none; text-transform: uppercase; }
+#nav a:hover, #nav a.active { background: linear-gradient(#6cb648, #3f8a26); color: #fff; }
+#slider { position: relative; height: 300px; overflow: hidden; background: #000; }
+#slider img { position: absolute; left: 0; top: 0; width: 960px; height: 300px; opacity: 0; transition: opacity 1s; }
+#slider img.on { opacity: 1; }
+#slider .caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 20px; background: rgba(0, 0, 0, 0.55); color: #fff; font: 20px Georgia, serif; }
+#slider .arrow { position: absolute; top: 120px; width: 34px; height: 50px; background: rgba(0, 0, 0, 0.45); color: #fff; font: bold 28px/48px Arial; text-align: center; cursor: pointer; }
+#slider .prev { left: 0; } #slider .next { right: 0; }
+#slider .dots { position: absolute; right: 18px; bottom: 14px; }
+#slider .dots i { display: inline-block; width: 9px; height: 9px; margin-left: 5px; border-radius: 5px; background: #aaa; }
+#slider .dots i.on { background: #f2c200; }
+#content { float: left; width: 610px; padding: 18px 10px 20px 22px; }
+#sidebar { float: right; width: 286px; padding: 18px 22px 20px 0; }
+.clear { clear: both; }
+h1 { font: normal 26px Georgia, serif; color: #2f6e1a; margin: 4px 0 10px; }
+h2 { font: normal 19px Georgia, serif; color: #2f6e1a; margin: 22px 0 10px; border-bottom: 1px dotted #9bbf86; padding-bottom: 4px; }
+p { margin: 0 0 10px; }
+.more { font-weight: bold; }
+.products { overflow: hidden; }
+.product { float: left; width: 186px; margin-right: 12px; padding: 8px; background: #f4f7f0; border: 1px solid #d8e3cf; box-sizing: border-box; }
+.product:last-child { margin-right: 0; }
+.product img { width: 168px; height: 100px; border: 1px solid #ccc; display: block; }
+.product h3 { font: bold 13px Arial, sans-serif; color: #2f6e1a; margin: 8px 0 4px; }
+.product p { font-size: 11px; height: 50px; overflow: hidden; }
+.btn { display: inline-block; padding: 4px 10px; background: linear-gradient(#ffd84a, #e3a800); border: 1px solid #b78a00; border-radius: 3px; color: #4a3500; font: bold 11px Arial; text-decoration: none; }
+.box { border: 1px solid #cfd9c6; margin-bottom: 16px; }
+.box h4 { margin: 0; padding: 7px 10px; background: linear-gradient(#6cb648, #3f8a26); color: #fff; font: bold 13px Arial, sans-serif; }
+.box .in { padding: 10px; font-size: 11px; }
+.news li { margin-bottom: 8px; }
+.news small { color: #888; display: block; }
+.fb { background: #edf0f7; border-color: #c3cbe0; }
+.fb h4 { background: linear-gradient(#6d84b4, #3b5998); }
+.hours td { padding: 2px 6px 2px 0; font-size: 11px; }
+.signup input[type=text] { width: 180px; border: 1px solid #aaa; padding: 3px; font-size: 11px; }
+.signup p { margin: 6px 0; }
+.signup .status { color: #2f6e1a; font-weight: bold; }
+#footer { background: #2f2f2f; color: #aaa; font-size: 11px; padding: 14px 22px; }
+#footer a { color: #ccc; }
+#footer .contact { color: #ddd; margin-bottom: 8px; }
+#footer .concept { color: #fff; font-size: 12px; margin-top: 8px; }
+/* Only used inside the makeover viewer on the new site: no scrollbars, no strip, no slideshow. */
+html.embed { scrollbar-width: none; }
+html.embed::-webkit-scrollbar { display: none; }
+html.embed .concept-strip { display: none; }
+.x-ring { outline: 4px solid #E8573A !important; outline-offset: 4px; animation: xring 2.4s ease-out; }
+@keyframes xring { 0%, 60% { outline-color: #E8573A; } 100% { outline-color: rgba(232, 87, 58, 0); } }
+</style>
+</head>
+<body>
+<div class="concept-strip">This is the "before" half of a website makeover concept: a recreated 2012-style site for a made-up business. <a href="index.html">See the makeover</a></div>
+<div id="wrapper">
+  <div id="header" data-m="top">
+    <div class="topcontact" data-x="call">Tel: +353 00 000 0000 &nbsp;|&nbsp; Email: <a href="mailto:hello@example.com">hello@example.com</a></div>
+    <div id="logo">Cloverhay Garden Centre<span>Your Local Garden Centre!</span></div>
+  </div>
+  <ul id="nav" data-x="cta">
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">About Us</a></li>
+    <li><a href="#">Plants</a></li>
+    <li><a href="#">Garden Furniture</a></li>
+    <li><a href="#">Christmas</a></li>
+    <li><a href="#">Gift Vouchers</a></li>
+    <li><a href="#">News</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">Contact Us</a></li>
+  </ul>
+  <div id="slider" data-m="hero" data-x="photos">
+    <img class="on" src="img/old-slide-1.webp" alt="Glasshouse">
+    <img src="img/old-slide-2.webp" alt="Christmas Trees">
+    <img src="img/old-slide-3.webp" alt="Pots">
+    <span class="arrow prev">&lsaquo;</span><span class="arrow next">&rsaquo;</span>
+    <div class="dots"><i class="on"></i><i></i><i></i></div>
+    <div class="caption">Welcome to Cloverhay Garden Centre</div>
+  </div>
+  <div id="content">
+    <h1 data-x="headline">Welcome to our website!</h1>
+    <p>Cloverhay Garden Centre is a family run business and we would like to welcome you to our new website. We stock a large range of plants, shrubs, trees, bedding plants, seeds, bulbs, garden furniture, BBQ's, pots, compost, fertilisers, garden tools and much much more. Our friendly and experienced staff are always on hand to help you with any queries you may have.</p>
+    <p>Whether you are a keen gardener or just starting out we have everything you need to make your garden beautiful all year round. We also stock a great selection of gifts and gift vouchers which are available for any amount. <a href="#" class="more">Click here to find out more &raquo;</a></p>
+    <h2 data-m="sell">Our Products</h2>
+    <div class="products">
+      <div class="product"><img src="img/old-thumb-1.webp" alt=""><h3>Christmas Trees</h3><p>Real Christmas trees now in stock. Large selection of sizes available. Call in today!</p><a href="#" class="btn">Read More &raquo;</a></div>
+      <div class="product"><img src="img/old-thumb-2.webp" alt=""><h3>Fruit &amp; Veg Plants</h3><p>Grow your own! We have a large range of vegetable plants, herbs and seeds.</p><a href="#" class="btn">Read More &raquo;</a></div>
+      <div class="product"><img src="img/old-thumb-3.webp" alt=""><h3>Pots &amp; Planters</h3><p>Terracotta, glazed and plastic pots in all shapes and sizes. Click for more info.</p><a href="#" class="btn">Read More &raquo;</a></div>
+    </div>
+    <h2 data-m="advice">About Us</h2>
+    <p>Cloverhay Garden Centre was established many years ago and has grown to become one of the best known garden centres in the area. We pride ourselves on our excellent customer service and quality products at competitive prices. Please feel free to call in and browse, we look forward to seeing you!</p>
+    <p>For further information please do not hesitate to <a href="#">contact us</a>.</p>
+  </div>
+  <div id="sidebar">
+    <div class="box" data-m="news" data-x="news">
+      <h4>Latest News</h4>
+      <div class="in"><ul class="news">
+        <li><a href="#">Christmas Opening Hours 2012</a><small>Posted on 14/11/2012</small></li>
+        <li><a href="#">Summer BBQ Weekend!!</a><small>Posted on 02/06/2012</small></li>
+        <li><a href="#">New Garden Furniture Range In Stock</a><small>Posted on 21/03/2012</small></li>
+      </ul></div>
+    </div>
+    <div class="box fb">
+      <h4>Find Us On Facebook</h4>
+      <div class="in">Like our page for news and special offers! <a href="#">Click here</a></div>
+    </div>
+    <div class="box" data-x="hours">
+      <h4>Opening Hours</h4>
+      <div class="in"><table class="hours">
+        <tr><td>Mon - Sat:</td><td>9.00am - 5.30pm</td></tr>
+        <tr><td>Sunday:</td><td>12.00pm - 5.00pm</td></tr>
+        <tr><td colspan="2">Closed Bank Holidays</td></tr>
+      </table></div>
+    </div>
+    <div class="box">
+      <h4>Join Our Mailing List</h4>
+      <form class="in signup" data-concept-form>
+        <p>Name:<br><input type="text" name="name"></p>
+        <p>Email:<br><input type="text" name="email"></p>
+        <p><input type="submit" value="Submit"></p>
+        <p class="status" data-form-status></p>
+      </form>
+    </div>
+  </div>
+  <div class="clear"></div>
+  <div id="footer" data-m="visit">
+    <div class="contact" data-x="visit">Cloverhay Garden Centre, Furze Road, Co. Cork &nbsp;|&nbsp; Tel: +353 00 000 0000 &nbsp;|&nbsp; Email: hello@example.com</div>
+    <div data-m="footer">&copy; Copyright 2012 Cloverhay Garden Centre. All Rights Reserved. &nbsp;|&nbsp; <a href="#">Home</a> &nbsp;|&nbsp; <a href="#">Sitemap</a> &nbsp;|&nbsp; <a href="#">Contact Us</a></div>
+    <div>The address is made up, the phone number and email are placeholders, the hours are examples and every photo was generated for this concept.</div>
+    <div class="concept">Concept site by Murilo Reis, not a real business.</div>
+  </div>
+</div>
+<script type="text/javascript">
+(function () {
+  var embed = /[?&]embed=1/.test(location.search);
+  if (embed) document.documentElement.className += " embed";
+  var imgs = document.querySelectorAll("#slider img"), dots = document.querySelectorAll("#slider .dots i"), i = 0;
+  function show(n) { imgs[i].className = ""; dots[i].className = ""; i = (n + imgs.length) % imgs.length; imgs[i].className = "on"; dots[i].className = "on"; }
+  document.querySelector("#slider .prev").onclick = function () { show(i - 1); };
+  document.querySelector("#slider .next").onclick = function () { show(i + 1); };
+  var still = embed || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  if (!still) setInterval(function () { show(i + 1); }, 5000);
+  var forms = document.querySelectorAll("[data-concept-form]");
+  for (var f = 0; f < forms.length; f++) {
+    forms[f].onsubmit = function (e) {
+      e.preventDefault();
+      this.querySelector("[data-form-status]").innerHTML = "This is a concept site, the form isn't connected.";
+    };
+  }
+})();
+</script>
+</body>
+</html>
