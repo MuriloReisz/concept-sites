@@ -258,11 +258,11 @@ p { margin: 0; text-wrap: pretty; }
   .calm-switch--top[aria-checked="true"] .calm-track i { transform: translateX(14px); }
 
   .hero { height: 150vh; }
-  .plane--room { top: 44%; }
+  .plane--room { top: 34%; }
   .plane--room img { object-position: 64% 50%; }
-  .plane--light { top: 44%; }
-  .plane--wash { background: linear-gradient(180deg, var(--shell) 0%, var(--shell) 46%, color-mix(in srgb, var(--shell) 0%, transparent) 60%); }
-  .plane--dentist img { right: -6vw; height: 50%; }
+  .plane--light { top: 34%; }
+  .plane--wash { background: linear-gradient(180deg, var(--shell) 0%, var(--shell) 35%, color-mix(in srgb, var(--shell) 0%, transparent) 47%); }
+  .plane--dentist img { right: -6vw; height: 58%; }
   .plane--plant img { left: -24vw; bottom: -12vh; height: 44%; }
   .hero-copy { top: 84px; transform: none; width: auto; right: 16px; left: 16px; gap: 16px; }
   .hero-copy h1 { font-size: 2.7rem; }

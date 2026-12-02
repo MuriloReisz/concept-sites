@@ -74,8 +74,8 @@ p { margin: 0; text-wrap: pretty; }
 .plane--room { z-index: 0; }
 .plane--room img { object-position: 50% 40%; filter: brightness(0.78) contrast(1.05); }
 .hero-word {
-  z-index: 1; inset: auto 0 auto 0; top: calc(var(--bar-h) + 0.2em); text-align: center;
-  font-size: clamp(6rem, 27vw, 30rem); line-height: 0.8; color: var(--chalk); letter-spacing: 0.01em; transform-origin: 50% 0;
+  z-index: 1; inset: auto 0 auto 0; top: calc(var(--bar-h) + 0.34em); text-align: center;
+  font-size: clamp(6rem, 25vw, 28rem); line-height: 0.8; color: var(--chalk); letter-spacing: 0.01em; transform-origin: 50% 0;
 }
 .plane--boxer { z-index: 2; transform-origin: 50% 100%; }
 .plane--boxer img { position: absolute; left: 70%; bottom: 0; width: auto; height: 72%; max-width: none; transform: translateX(-50%); object-fit: contain; filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.35)); }
@@ -150,7 +150,10 @@ p { margin: 0; text-wrap: pretty; }
 .cls { position: relative; padding: 8px 6px 10px; font-family: var(--hand); color: var(--marker); line-height: 1.1; transition: opacity 260ms var(--snap); }
 .cls time { display: block; font-size: 0.9375rem; color: rgba(29, 37, 48, 0.7); }
 .cls span { display: block; font-size: 1rem; overflow-wrap: break-word; hyphens: manual; }
-.cls svg { position: absolute; inset: -2px -4px; width: calc(100% + 8px); height: calc(100% + 4px); overflow: visible; pointer-events: none; }
+.cls svg { position: absolute; overflow: visible; pointer-events: none; }
+.cls .ring-svg { inset: -2px -4px; width: calc(100% + 8px); height: calc(100% + 4px); }
+.cls .strike-svg { inset: 0; width: 100%; height: 100%; }
+.cls .nm { font-style: normal; }
 .cls path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
 .cls.is-out .strike, .cls.is-in .ring { opacity: 1; }
 .cls .strike { stroke: var(--marker); stroke-width: 2.6; transition: stroke-dashoffset 260ms ease-in; }
@@ -225,11 +228,14 @@ p { margin: 0; text-wrap: pretty; }
   .bar nav { justify-content: end; }
   .board-act { grid-template-columns: 1fr; }
   .board-side { position: static; }
-  .board-act { padding-top: 72px; padding-bottom: 72px; gap: 24px; }
-  .board-side { grid-template-columns: 1fr 1fr; gap: 16px 40px; align-items: start; }
+  .board-act { padding-top: 72px; padding-bottom: 72px; gap: 12px; }
+  .board-side { grid-template-columns: 1fr 1fr; gap: 10px 40px; align-items: start; }
   .board-side h2, .verdict, .verdict-btn, .board-side .fine { grid-column: 1 / -1; }
   .board-side h2 { font-size: clamp(2.6rem, 5.4vw, 4rem); }
   .verdict { min-height: 0; }
+  .board { padding: 14px 12px 16px; }
+  .day h3 { font-size: 1.3rem; padding-bottom: 6px; }
+  .cls { padding: 5px 4px 7px; }
   .cut--room, .join { grid-template-columns: 1fr; }
   .cut--room .cut-text, .join .fine { grid-column: auto; }
   .room-h { position: static; }
@@ -245,7 +251,7 @@ p { margin: 0; text-wrap: pretty; }
 
   .hero { min-height: 600px; }
   .plane--room img { object-position: 42% 40%; }
-  .hero-word { top: calc(var(--bar-h) + 3vh); font-size: 30vw; }
+  .hero-word { top: calc(var(--bar-h) + 0.36em); font-size: 30vw; }
   .plane--boxer img { left: 54%; height: 60%; bottom: 19%; }
   .plane--bag img { left: auto; right: -30vw; top: -6vh; height: 92%; filter: blur(4px) brightness(0.5); }
   .hero::after { height: 52%; background: linear-gradient(0deg, rgba(10, 10, 9, 0.96) 0%, rgba(10, 10, 9, 0.78) 40%, transparent); }

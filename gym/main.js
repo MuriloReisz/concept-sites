@@ -50,7 +50,6 @@
   /* Build the board. Every class gets its own hand-drawn strike and ring. */
   const board = $("[data-board]");
   const jit = (n) => (Math.random() * 2 - 1) * n;
-  const strikePath = () => `M${2 + jit(2)} ${24 + jit(4)} Q ${50 + jit(8)} ${16 + jit(5)} ${98 + jit(2)} ${20 + jit(4)}`;
   const ringPath = () =>
     `M${62 + jit(4)} ${-1 + jit(2)} C ${96 + jit(3)} ${-2 + jit(2)}, ${106 + jit(3)} ${12 + jit(3)}, ${100 + jit(3)} ${25 + jit(3)} ` +
     `C ${92 + jit(3)} ${40 + jit(2)}, ${30 + jit(4)} ${44 + jit(2)}, ${6 + jit(3)} ${35 + jit(3)} ` +
@@ -67,15 +66,39 @@
     classes.filter((c) => c.day === day).forEach((c) => {
       const el = document.createElement("p");
       el.className = "cls";
-      el.innerHTML = `<time>${c.time}</time><span>${c.name}</span>` +
-        `<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">` +
-        `<path class="strike" pathLength="1" d="${strikePath()}"/>` +
-        `<path class="ring" pathLength="1" d="${ringPath()}"/></svg>`;
+      el.innerHTML = `<time>${c.time}</time><span><i class="nm">${c.name}</i></span>` +
+        `<svg class="ring-svg" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">` +
+        `<path class="ring" pathLength="1" d="${ringPath()}"/></svg>` +
+        `<svg class="strike-svg" aria-hidden="true"></svg>`;
       c.el = el;
+      c.wob = Array.from({ length: 9 }, () => jit(1.6));
       col.append(el);
     });
     board.append(col);
   });
+
+  function drawStrikes() {
+    classes.forEach((c) => {
+      const svg = c.el.querySelector(".strike-svg");
+      const box = c.el.getBoundingClientRect();
+      if (!box.width) return;
+      svg.setAttribute("viewBox", `0 0 ${box.width.toFixed(1)} ${box.height.toFixed(1)}`);
+      const lines = [...c.el.querySelector(".nm").getClientRects()];
+      svg.innerHTML = lines.map((r, i) => {
+        const w = c.wob.slice(i * 3, i * 3 + 3);
+        const y = r.top - box.top + r.height * 0.55;
+        const a = r.left - box.left - 4, b = r.right - box.left + 4;
+        return `<path class="strike" pathLength="1" style="transition-delay: calc(var(--d, 0ms) + ${i * 150}ms)" ` +
+          `d="M${a.toFixed(1)} ${(y + w[0]).toFixed(1)} Q ${((a + b) / 2).toFixed(1)} ${(y - 2 + w[1]).toFixed(1)} ${b.toFixed(1)} ${(y + w[2]).toFixed(1)}"/>`;
+      }).join("");
+    });
+  }
+  drawStrikes();
+  let strikeRaf = 0;
+  const redrawStrikes = () => { cancelAnimationFrame(strikeRaf); strikeRaf = requestAnimationFrame(drawStrikes); };
+  addEventListener("resize", redrawStrikes);
+  addEventListener("load", redrawStrikes);
+  if (document.fonts) document.fonts.ready.then(redrawStrikes);
 
   /* The picker marks up the board. */
   const choice = { goal: null, when: null };
