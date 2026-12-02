@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept websites for small businesses · Murilo Reis</title>
+<meta name="description" content="Concept websites for made-up Irish small businesses, each with one interaction built for its trade. Designed and built by Murilo Reis in Cork.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root { --paper: #f4f3ef; --card: #fff; --ink: #18181a; --ink-2: #55565c; --ink-3: #6f7077; --line: #e3e1db; --accent: #1f6f5c; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 16px/1.55 Geist, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+header { padding: 64px 0 40px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: end; }
+h1 { font: 400 clamp(44px, 6.4vw, 84px)/0.98 "Instrument Serif", Georgia, serif; letter-spacing: -.02em; }
+header p { color: var(--ink-2); font-size: 17px; max-width: 440px; }
+header p + p { margin-top: 12px; font-size: 14.5px; color: var(--ink-3); }
+.by { font-size: 14px; color: var(--ink-3); margin-bottom: 22px; }
+.by a { color: var(--ink); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding-bottom: 72px; }
+.site { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
+.site:hover { transform: translateY(-3px); box-shadow: 0 24px 50px -28px rgba(24,24,26,.35); }
+.site img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
+.site .txt { padding: 16px 18px 18px; display: grid; gap: 6px; }
+.site h2 { font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+.site .trade { font-size: 13.5px; color: var(--ink-3); }
+.site .move { font-size: 14.5px; color: var(--ink-2); }
+.site .go { margin-top: 6px; font-size: 14px; font-weight: 500; color: var(--accent); }
+footer { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 14px; color: var(--ink-3); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer a { color: var(--ink-2); }
+@media (max-width: 960px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } header { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .grid { grid-template-columns: minmax(0, 1fr); } header { padding-top: 40px; } }
+@media (prefers-reduced-motion: reduce) { .site { transition: none; } .site:hover { transform: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <p class="by">By <a href="https://muriloreisz.com/">Murilo Reis</a>, AI &amp; Automation Engineer in Cork</p>
+      <h1>Websites for small businesses, one idea each.</h1>
+    </div>
+    <div>
+      <p>Every site here is for a made-up business. Each one has a single interaction built around how that trade really works, from a bakery's oven board to a dentist's "I'm nervous" switch.</p>
+      <p>All the photos were generated for these concepts, and the forms don't send anything.</p>
+    </div>
+  </header>
+  <main class="grid" data-grid></main>
+  <footer><span>Concept sites by Murilo Reis. None of these businesses are real.</span><a href="https://muriloreisz.com/">muriloreisz.com</a></footer>
+</div>
+<script>
+// One entry per site; the gallery is built from this list.
+const SITES = [
+  { dir: "dental", name: "Tidewell Dental", trade: "Family dentist by the sea", move: "An \"I'm nervous\" switch calms the whole page and starts a breathing guide." },
+  { dir: "gym", name: "Dornóg Boxing & Strength", trade: "Boxing and strength gym, Cork", move: "Pick a goal and a time, and the class timetable marks itself up like a coach's whiteboard." },
+  { dir: "hotel", name: "Saltrann House", trade: "Nine-room retreat, West Cork", move: "Scroll sets the hour: the sun crosses the coast from first light to the evening fire." },
+  { dir: "saas", name: "Murmora", trade: "AI receptionist for small businesses", move: "Play a call for a salon, garage or dentist and watch the booking fill itself in." },
+  { dir: "cafe", name: "Kittiwake Bakehouse", trade: "Bakery and café, Cork", move: "The oven board shows what's baking now and what comes out next, from the bake times." },
+  { dir: "plumber", name: "Tallowford Plumbing & Heating", trade: "Plumber and heating engineer", move: "Pick what's wrong and get an urgency verdict plus three steps to take right now." },
+];
+document.querySelector("[data-grid]").innerHTML = SITES.map((s) => `
+  <a class="site" href="${s.dir}/">
+    <img src="thumbs/${s.dir}.jpg" alt="${s.name} concept website, top of the page" loading="lazy" width="1024" height="768">
+    <div class="txt"><h2>${s.name}</h2><span class="trade">${s.trade}</span><span class="move">${s.move}</span><span class="go">Open the site</span></div>
+  </a>`).join("");
+</script>
+</body>
+</html>
