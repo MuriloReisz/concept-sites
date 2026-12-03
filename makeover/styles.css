@@ -66,9 +66,10 @@ p { margin: 0; text-wrap: pretty; }
 .xray-clip { position: absolute; inset: 0; overflow: hidden; clip-path: inset(0 calc(100% - var(--split)) 0 0); background: #dfe6d5; box-shadow: none; }
 .xray-clip iframe { position: absolute; left: 0; top: 0; border: 0; width: 100%; height: 100%; transform-origin: 0 0; pointer-events: none; background: #dfe6d5; }
 .xray.is-full .handle, .xray.is-full .xray-tag--after { display: none; }
-.xray-tag { position: absolute; top: 14px; padding: 6px 12px; border-radius: 999px; font: 700 0.75rem/1 var(--text); letter-spacing: 0.08em; text-transform: uppercase; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2); }
-.xray-tag--before { left: 14px; background: var(--sun); color: var(--ink); }
-.xray-tag--after { right: 14px; background: var(--leaf); color: var(--cream); }
+.xray-tag { position: absolute; bottom: 18px; padding: 6px 12px; border-radius: 999px; font: 700 0.75rem/1 var(--text); letter-spacing: 0.08em; text-transform: uppercase; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2); }
+.xray-tag--before { right: calc(100% - var(--split) + 16px); background: var(--sun); color: var(--ink); }
+.xray.is-full .xray-tag--before { right: auto; left: 16px; }
+.xray-tag--after { left: calc(var(--split) + 16px); background: var(--leaf); color: var(--cream); }
 .handle { position: absolute; top: 0; bottom: 0; left: var(--split); width: 44px; margin-left: -22px; pointer-events: none; touch-action: none; }
 .handle::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18), 0 0 18px rgba(0, 0, 0, 0.25); }
 .handle-knob { position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; pointer-events: auto; cursor: ew-resize; touch-action: none; border-radius: 50%; background: #fff; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); display: flex; align-items: center; justify-content: center; gap: 8px; }
@@ -212,6 +213,7 @@ p { margin: 0; text-wrap: pretty; }
   }
   .dock a { display: flex; align-items: center; justify-content: center; border-radius: 12px; font-weight: 700; text-decoration: none; color: var(--leaf); background: #fff; border: 1px solid var(--line); font-size: 0.9375rem; }
   .dock .dock-call { background: var(--leaf); color: var(--cream); border: 0; }
+  .xray-tag { bottom: 82px; }
   .foot { flex-direction: column; }
 }
 
